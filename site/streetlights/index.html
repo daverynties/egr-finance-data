@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="A one-page fact sheet: how many streetlights East Grand Rapids has, what type they are, what the city can afford, what else the city is paying for, and what it would cost to make new lights warm (2700K) instead of harsh white. Sourced from Consumers Energy's own inventory and the city's audited financial report." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://egr-finance.vercel.app/streetlights/" />
+  <meta property="og:title" content="EGR Streetlights: The Case for Warm Light" />
+  <meta property="og:description" content="437 Consumers Energy streetlights in EGR: 227 LED, 207 sodium, 3 mercury vapor. Nobody publishes what color the LEDs are. What a warm-light standard would cost, in real numbers." />
+  <meta property="og:image" content="https://egr-finance.vercel.app/assets/share-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EGR Streetlights: The Case for Warm Light" />
+  <meta name="twitter:description" content="437 streetlights, half already LED, no published color record — and what it would cost to go warm. Sourced numbers only." />
+  <meta name="twitter:image" content="https://egr-finance.vercel.app/assets/share-card.png" />
+  <meta name="color-scheme" content="light dark" />
+  <script>document.documentElement.dataset.theme='light';</script>
+  <link rel="icon" href="data:," />
+  <link rel="canonical" href="https://egr-finance.vercel.app/streetlights/" />
+  <title>EGR Streetlights — Warm Light, Real Numbers</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+    :root{
+      --paper:#f6f8f7;
+      --surface:#ffffff;
+      --surface-2:#eef3f1;
+      --ink:#12201e;
+      --muted:#4f625e;
+      --line:#cbd7d3;
+      --line-strong:#9eb0aa;
+      --navy:#153f52;
+      --teal:#176c68;
+      --amber:#9a5d0b;
+      --warm:#c47b1e;
+      --warm-soft:#f7e3c2;
+      --shadow:0 1px 2px rgba(12,36,33,.08), 0 14px 36px rgba(12,36,33,.05);
+      --radius:12px;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --paper:#101816;
+        --surface:#17221f;
+        --surface-2:#1c2b27;
+        --ink:#f0f5f3;
+        --muted:#b4c2be;
+        --line:#314640;
+        --line-strong:#587068;
+        --navy:#88c4dc;
+        --teal:#72c8bf;
+        --amber:#f2ba64;
+        --warm:#e8a34c;
+        --warm-soft:#3d2c12;
+        --shadow:0 1px 2px rgba(0,0,0,.24), 0 18px 42px rgba(0,0,0,.18);
+      }
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Sans 3",sans-serif;line-height:1.5;font-size:16px}
+    a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+    a:hover{text-decoration-thickness:2px}
+    .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 94%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .topbar-inner{max-width:880px;margin:auto;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:.88rem}
+    .brand span{color:var(--muted);font-weight:500}
+    .date-chip{font-size:.74rem;font-weight:700;color:var(--navy);white-space:nowrap}
+    main{max-width:880px;margin:0 auto;padding:34px 20px 44px}
+    .eyebrow{margin:0 0 10px;color:var(--teal);font-weight:700;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.05;letter-spacing:-.03em;font-weight:650;margin:0}
+    h1 .accent{color:var(--warm)}
+    .standfirst{font-size:1.08rem;line-height:1.45;color:var(--muted);margin:14px 0 0;max-width:760px}
+    .standfirst strong{color:var(--ink)}
+    section{padding-top:26px;border-top:1px solid var(--line);margin-top:26px}
+    .section-kicker{font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);margin:0 0 5px}
+    h2{font-size:1.42rem;margin:0 0 8px;letter-spacing:-.02em;font-weight:650}
+    .lede{font-size:.98rem;color:var(--muted);max-width:760px;margin:0}
+    .lede strong{color:var(--ink)}
+    .metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 0}
+    .metric{background:var(--surface);border:1px solid var(--line);padding:15px 16px;box-shadow:var(--shadow)}
+    .metric b{font-size:1.65rem;color:var(--navy);display:block;line-height:1.05;font-weight:650}
+    .metric b.warm{color:var(--warm)}
+    .metric span{display:block;font-size:.76rem;color:var(--muted);margin-top:6px}
+    .chart-wrap{background:var(--surface);border:1px solid var(--line);padding:18px 20px;margin:18px 0 0;box-shadow:var(--shadow)}
+    .chart-title{font-size:1.05rem;font-weight:650;margin:0}
+    .chart-note{font-size:.74rem;color:var(--muted);margin:4px 0 12px}
+    .chart-svg{display:block;width:100%;height:auto;overflow:visible}
+    .chart-svg text{font-family:"Source Sans 3",sans-serif;fill:var(--muted);font-size:13px}
+    .chart-svg .value{fill:var(--ink);font-weight:700}
+    .chart-svg .grid{stroke:var(--line);stroke-width:1}
+    .bar-led{fill:var(--teal)}
+    .bar-hps{fill:var(--warm)}
+    .bar-mv{fill:var(--line-strong)}
+    .bar-cost{fill:var(--teal)}
+    .bar-cost-max{fill:var(--teal);opacity:.28}
+    .bar-fund{fill:var(--navy)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 0}
+    .panel{background:var(--surface);border:1px solid var(--line);padding:16px 18px;box-shadow:var(--shadow)}
+    .panel h3{margin:0 0 6px;font-size:1rem;font-weight:650}
+    .panel p{margin:0;color:var(--muted);font-size:.9rem}
+    .panel p + p{margin-top:8px}
+    .panel .big{color:var(--navy);font-weight:700}
+    .table-wrap{margin:18px 0 0;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow-x:auto}
+    table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.4;min-width:520px}
+    th{text-align:left;color:var(--muted);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;background:var(--surface-2)}
+    th,td{padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+    tbody tr:last-child td{border-bottom:0}
+    td:first-child{font-weight:650;color:var(--ink)}
+    td.num,th.num{text-align:right;white-space:nowrap}
+    .zero{color:var(--teal);font-weight:700}
+    .inferred{font-size:.7rem;font-weight:700;color:var(--amber);white-space:nowrap}
+    .plate{list-style:none;margin:14px 0 0;padding:0;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+    .plate li{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:baseline}
+    .plate li:last-child{border-bottom:0}
+    .plate .item{font-weight:650}
+    .plate .fig{font-weight:700;color:var(--navy);white-space:nowrap;font-size:1.02rem}
+    .plate .note{grid-column:1/-1;color:var(--muted);font-size:.85rem;margin:0}
+    .caveat{margin:16px 0 0;padding:14px 16px;background:var(--surface-2);border:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+    .caveat strong{color:var(--ink)}
+    .bottom-line{margin:18px 0 0;padding:18px 20px;background:var(--warm-soft);border-left:4px solid var(--warm)}
+    .bottom-line strong{display:block;font-size:1.08rem;margin-bottom:5px}
+    .bottom-line p{margin:0;font-size:.94rem}
+    .sources{font-size:.78rem;color:var(--muted);margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
+    .sources p{margin:0 0 7px}
+    .sources strong{color:var(--ink)}
+    footer{margin-top:20px;padding:16px 0 2px;border-top:1px solid var(--line);color:var(--muted);font-size:.76rem;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    footer p{margin:0}
+    @media (max-width:760px){
+      .metric-grid{grid-template-columns:1fr 1fr}
+      .two-col{grid-template-columns:1fr}
+      footer{grid-template-columns:1fr;gap:8px}
+    }
+    @media print{
+      .topbar{position:static}
+      body{font-size:11.5pt;background:#fff}
+      main{padding:6px 0 0;max-width:none}
+      section{margin-top:14px;padding-top:12px}
+      .metric,.panel,.chart-wrap,.table-wrap,.plate{box-shadow:none}
+      a{color:inherit;text-decoration:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">EGR City Spending <span>— an independent explainer</span></a>
+      <span class="date-chip">December 2026</span>
+    </div>
+  </div>
+
+  <main>
+    <p class="eyebrow">Fact sheet — East Grand Rapids streetlights</p>
+    <h1>437 streetlights. Half are already LED. <span class="accent">Nobody publishes what color they are.</span></h1>
+    <p class="standfirst">Every sodium light in East Grand Rapids will eventually be replaced by an LED. The decision in front of the city is whether those replacements glow <strong>warm (2700K, like the old lights)</strong> or <strong>harsh white (4000K)</strong> — and that decision is cheapest before the replacements roll, not after. All the numbers are on this page.</p>
+
+    <div class="metric-grid">
+      <div class="metric"><b>437</b><span>streetlights in city limits, maintained by Consumers Energy</span></div>
+      <div class="metric"><b>227</b><span>already LED — 52% of the fleet</span></div>
+      <div class="metric"><b class="warm">210</b><span>sodium / mercury lights still up — all will convert to LED</span></div>
+      <div class="metric"><b>$6.16M</b><span>city reserve (General Fund unassigned, FY2026 audited)</span></div>
+    </div>
+
+    <section aria-labelledby="fleet-title">
+      <p class="section-kicker">1 — The lights</p>
+      <h2 id="fleet-title">What is on the poles</h2>
+      <div class="chart-wrap">
+        <p class="chart-title">Consumers Energy streetlights in EGR, by lamp type</p>
+        <p class="chart-note">Source: Consumers Energy streetlight inventory (ArcGIS, “StreetlightsOutage_PROD”), clipped to the city boundary, December 2026. 389 are cobra-heads; 38 are post-tops.</p>
+        <svg class="chart-svg" viewBox="0 0 720 168" role="img" aria-label="Bar chart: LED 227 lights, high-pressure sodium 207 lights, mercury vapor 3 lights.">
+          <line class="grid" x1="190" y1="6" x2="190" y2="138"></line>
+          <line class="grid" x1="290" y1="6" x2="290" y2="138"></line>
+          <line class="grid" x1="390" y1="6" x2="390" y2="138"></line>
+          <line class="grid" x1="490" y1="6" x2="490" y2="138"></line>
+          <line class="grid" x1="590" y1="6" x2="590" y2="138"></line>
+          <line class="grid" x1="690" y1="6" x2="690" y2="138"></line>
+          <text x="190" y="156" text-anchor="middle">0</text>
+          <text x="290" y="156" text-anchor="middle">50</text>
+          <text x="390" y="156" text-anchor="middle">100</text>
+          <text x="490" y="156" text-anchor="middle">150</text>
+          <text x="590" y="156" text-anchor="middle">200</text>
+          <text x="690" y="156" text-anchor="middle">250</text>
+          <text x="0" y="32">LED</text>
+          <rect class="bar-led" x="190" y="16" width="454" height="24" rx="2"></rect>
+          <text class="value" x="654" y="33">227</text>
+          <text x="0" y="80">High-pressure sodium</text>
+          <rect class="bar-hps" x="190" y="64" width="414" height="24" rx="2"></rect>
+          <text class="value" x="614" y="81">207</text>
+          <text x="0" y="128">Mercury vapor</text>
+          <rect class="bar-mv" x="190" y="112" width="6" height="24" rx="2"></rect>
+          <text class="value" x="206" y="129">3</text>
+        </svg>
+      </div>
+      <p class="lede" style="margin-top:14px">The 207 sodium lights are the warm orange glow. Consumers is retiring that technology: as those lights fail or age out, LEDs go up in their place. <strong>Once a street converts, its color is set for the life of the fixture.</strong></p>
+    </section>
+
+    <section aria-labelledby="unknown-title">
+      <p class="section-kicker">2 — The gaps</p>
+      <h2 id="unknown-title">What nobody publishes</h2>
+      <div class="two-col">
+        <div class="panel">
+          <h3>The color of the 227 LEDs</h3>
+          <p>No public record exists. The Consumers inventory has no color-temperature field, and no city document says how many of EGR's LEDs are 2700K vs. 4000K. Anyone quoting a split is guessing.</p>
+        </div>
+        <div class="panel">
+          <h3>The city's own lights</h3>
+          <p>The 437 count is Consumers lights only. The city owns more — Gaslight Village's decorative lights, the Lakeside Drive ornamentals (92 in the last phase of the city's 2017 retrofit) — but <span class="big">no total count is published anywhere</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="money-title">
+      <p class="section-kicker">3 — The city's money</p>
+      <h2 id="money-title">What East Grand Rapids has</h2>
+      <div class="metric-grid" style="margin-top:14px">
+        <div class="metric"><b>$6,400,843</b><span>General Fund balance, total (FY2026)</span></div>
+        <div class="metric"><b>$6,155,632</b><span>unassigned — 37.7% of GF spending; city policy floor is 20–25%</span></div>
+        <div class="metric"><b>$8,026,203</b><span>balances across all governmental funds</span></div>
+        <div class="metric"><b>$132,000</b><span>street lighting budget, FY2026-27 (FY2025 actual: $118,721)</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cost-title">
+      <p class="section-kicker">4 — The cost of going warm</p>
+      <h2 id="cost-title">Three ways to do it</h2>
+      <p class="lede">A fixture swap on an existing pole runs <strong>$330–$1,200 installed</strong> in documented municipal projects (low end: plain cobra-head, city crew; high end: decorative post-top, contractor). Applied to EGR's counts <span class="inferred">(inferred — benchmarks, not a quote)</span>:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Scenario</th><th scope="col" class="num">Cost</th><th scope="col" class="num">Share of reserve</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Set a warm standard (2700K or lower) for every future replacement</td>
+              <td class="num zero">≈ $0 extra</td>
+              <td class="num">~0%</td>
+            </tr>
+            <tr>
+              <td>Swap the 227 existing LEDs to warm, early</td>
+              <td class="num">$74,910 – $272,400</td>
+              <td class="num">1.2% – 4.4%</td>
+            </tr>
+            <tr>
+              <td>Swap all 437 Consumers lights to warm</td>
+              <td class="num">$144,210 – $524,400</td>
+              <td class="num">2.3% – 8.5%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="chart-wrap">
+        <p class="chart-title">Swap costs vs. the city's reserve</p>
+        <p class="chart-note">Same scale. Full-width bar: General Fund unassigned balance, $6,155,632 (FY2026 audited financial report).</p>
+        <svg class="chart-svg" viewBox="0 0 720 158" role="img" aria-label="Bar chart: unassigned reserve 6,155,632 dollars; swapping the 227 LEDs costs 74,910 to 272,400 dollars; swapping all 437 lights costs 144,210 to 524,400 dollars.">
+          <text x="0" y="26">Unassigned reserve</text>
+          <rect class="bar-fund" x="190" y="10" width="500" height="22" rx="2"></rect>
+          <text class="value" x="700" y="26">$6.16M</text>
+          <text x="0" y="72">Swap 227 LEDs</text>
+          <rect class="bar-cost-max" x="190" y="56" width="22" height="22" rx="2"></rect>
+          <rect class="bar-cost" x="190" y="56" width="6" height="22" rx="2"></rect>
+          <text class="value" x="222" y="72">$75K – $272K</text>
+          <text x="0" y="118">Swap all 437 lights</text>
+          <rect class="bar-cost-max" x="190" y="102" width="43" height="22" rx="2"></rect>
+          <rect class="bar-cost" x="190" y="102" width="12" height="22" rx="2"></rect>
+          <text class="value" x="243" y="118">$144K – $524K</text>
+          <text x="190" y="146">Even the largest swap is under 9% of the reserve.</text>
+        </svg>
+      </div>
+      <div class="caveat">
+        <strong>Ownership caveat:</strong> these are Consumers Energy's fixtures, not the city's — the totals are what replacement <em>costs</em>, not a quote for what EGR would pay. Consumers replaces failed lights with LEDs at no cost to the city, so the ≈$0 path is a <strong>specification ask</strong> (the city asks Consumers to make 2700K the EGR standard), not a purchase. Swapping working fixtures early is fee-based, priced by a Consumers quote. The city's own lights are the city's to change directly, at the same benchmark rates — once someone publishes how many there are.
+      </div>
+    </section>
+
+    <section aria-labelledby="plate-title">
+      <p class="section-kicker">5 — Context</p>
+      <h2 id="plate-title">What else the city is paying for</h2>
+      <p class="lede">The commitments already on the books, from the same audited report (FY2026, year ended June 30, 2026). Listed as context, not as a ranking — where a light swap fits among them is for residents and the commission to judge.</p>
+      <ul class="plate">
+        <li>
+          <span class="item">Roads</span>
+          <span class="fig">$6.07M spent in FY2026</span>
+          <p class="note">Major and local street funds combined — the city's largest capital push, funded by the street millage and General Fund transfers.</p>
+        </li>
+        <li>
+          <span class="item">Public safety</span>
+          <span class="fig">$5.88M a year</span>
+          <p class="note">Police and fire, the largest single line in the General Fund (FY2026 actual).</p>
+        </li>
+        <li>
+          <span class="item">Water and sewer</span>
+          <span class="fig">$5.07M a year</span>
+          <p class="note">Cost of running the utility system in FY2026 — paid from residents' water and sewer bills, not taxes.</p>
+        </li>
+        <li>
+          <span class="item">Parks bond projects</span>
+          <span class="fig">$1.75M spent in FY2026</span>
+          <p class="note">Construction under the 2022 parks bonds; $1.46M of that fund remained at year-end, with more work scheduled. A separate 2025 bond issue covers playgrounds.</p>
+        </li>
+        <li>
+          <span class="item">Debt payments</span>
+          <span class="fig">$1.14M a year</span>
+          <p class="note">Principal and interest paid in FY2026 on $9.84M of governmental debt. The parks (2022) and playground (2025) bonds run through 2042.</p>
+        </li>
+        <li>
+          <span class="item">Pension and retiree health care</span>
+          <span class="fig">$6.49M still owed</span>
+          <p class="note">Long-term liabilities on the books at June 30, 2026: $2.75M pension + $3.75M retiree health (OPEB), paid down through annual contributions.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="ask-title">
+      <p class="section-kicker">6 — The ask</p>
+      <h2 id="ask-title">What residents are asking for</h2>
+      <div class="bottom-line">
+        <strong>One standard, set now: warm light — 2700K or lower — for every streetlight replacement in East Grand Rapids.</strong>
+        <p>Plus two small things: swap the harshest white outliers early instead of waiting out their lifespan, and publish the full inventory — the color of what's already up, and a count of the city's own lights — so the next decision starts from facts, not a blank page.</p>
+      </div>
+    </section>
+
+    <div class="sources">
+      <p><strong>Sources.</strong> Consumers Energy public ArcGIS streetlight inventory (“StreetlightsOutage_PROD,” the data behind streetlights.consumersenergy.com), clipped to the EGR municipal boundary, pulled December 8, 2026. City of East Grand Rapids FY2026 Annual Comprehensive Financial Report (year ended June 30, 2026) — fund balances, street-fund, public safety, water/sewer, parks-fund, debt-service, pension and OPEB figures. City Q1 FY2026-27 financial report and FY2025 general-ledger detail (FOIA) — street lighting budget and actuals. City streetlights page (eastgrmi.gov) — ownership split. Per-fixture costs: documented municipal projects compiled at thepricer.org (Marshfield, WI 2024: ~$331/light; Wheaton, IL 2025: ~$1,154/light), cross-checked against Grand Rapids' 2018 LED program (~$449/fixture, Government Technology).</p>
+      <p><strong>Not claimed:</strong> no 4000K/2700K split for the existing LEDs, and no combined citywide light total — neither is published anywhere, so both gaps are stated rather than estimated.</p>
+    </div>
+
+    <footer>
+      <p>Built by an East Grand Rapids resident. Self-funded. Not affiliated with the City of East Grand Rapids, Kent County, or any campaign.</p>
+      <p>Part of the <a href="/">EGR city spending explainer</a>. See also the <a href="/parking-deck/">parking deck bond guide</a>. Every number on this page traces to the sources above.</p>
+    </footer>
+  </main>
+</body>
+</html>
