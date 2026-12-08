@@ -123,6 +123,46 @@ from the FY2026 ACFR governmental-funds and proprietary-funds statements:
 | Debt payments | $1.14M in FY2026 | Governmental debt service: principal $780,000 + interest $359,181 = $1,139,181; governmental debt outstanding $9,839,016; Parks Millage (2022 GO bonds) and Playground Millage (2025 GO bonds) funds both run to FY2042 |
 | Pension + retiree health | $6.49M owed | MD&A long-term liabilities: net pension liability $2,746,434 + OPEB liability $3,746,515 = $6,492,949 |
 
+## Opinion section (added Dec. 8, 2026): "What the AI recommends"
+
+The page carries one opinion section, placed after "The ask" (section 6) and
+before the sources block. It is **labeled opinion and fenced off from the
+sourced figures**: the section sits in a dashed-border box headed by an
+"Opinion — not city data" tag, with an explicit note that everything above it
+is sourced fact and this section is judgment. No figure in the recommendation
+introduces new numbers — it only reuses figures already sourced on the page
+(210 future conversions; $74,910–$272,400 early-swap range; $132,000/yr
+street-lighting budget).
+
+The recommendation as published:
+
+1. **Set the standard now, while it's free.** Every sodium light Consumers
+   replaces becomes an LED. A warm standard — 2700K or lower — adopted today
+   costs ≈ $0 and decides the color of 210 future lights before they go up.
+2. **Don't pay for a mass swap.** Replacing working LEDs early
+   ($74,910–$272,400) is the worst-value version of this idea. Swap only the
+   harshest white outliers — the corners residents actually complain about —
+   inside the existing $132,000-a-year street-lighting budget.
+3. **Publish the inventory.** One page listing every light, its owner, and its
+   color temperature ends this argument permanently. Right now, nobody can
+   even say how many harsh-white lights there are.
+
+### AI votes panel
+
+The opinion section ends with an "AI votes" mini-panel (a `<ul class="votes">`
+in the HTML), in the style of the parking-deck bond guide. Each vote is a
+single `<li>`: AI name, one-word verdict, one-line quote. **It currently
+contains only one vote:**
+
+- **Muse (Spark) — Yes.** "The rare civic upgrade that's free if you set the
+  spec before the conversions happen — and the costliest version is the one
+  nobody's proposing."
+
+Grok's vote was requested by email on 2026-12-08; it had not been received
+when this section shipped. Add Grok's, Claude's, or Codex's votes **only when
+actually received**, as identical one-line entries in the same list — never
+invent or paraphrase a vote into existence.
+
 ## How to update this page
 
 - **New ACFR (each December):** update the fund-balance figures and the

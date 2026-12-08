@@ -117,6 +117,20 @@
     .bottom-line{margin:18px 0 0;padding:18px 20px;background:var(--warm-soft);border-left:4px solid var(--warm)}
     .bottom-line strong{display:block;font-size:1.08rem;margin-bottom:5px}
     .bottom-line p{margin:0;font-size:.94rem}
+    .opinion-box{margin:16px 0 0;padding:16px 18px;background:var(--surface);border:1px dashed var(--line-strong);box-shadow:var(--shadow)}
+    .opinion-tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--amber);background:var(--warm-soft);border:1px solid var(--warm);padding:3px 8px;border-radius:999px}
+    .opinion-note{margin:10px 0 0;color:var(--muted);font-size:.9rem}
+    .recs{margin:14px 0 0;padding:0 0 0 20px}
+    .recs li{margin:0 0 10px;font-size:.95rem}
+    .recs li:last-child{margin-bottom:0}
+    .recs strong{color:var(--ink)}
+    .votes{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+    .votes-title{margin:16px 0 0;font-size:1rem;font-weight:650}
+    .votes li{padding:7px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+    .votes li:last-child{border-bottom:0;padding-bottom:0}
+    .vote-name{font-weight:700;color:var(--ink)}
+    .vote-verdict{font-weight:700;color:var(--teal);text-transform:uppercase;font-size:.8rem;letter-spacing:.05em;margin-left:8px}
+    .vote-quote{color:var(--muted)}
     .sources{font-size:.78rem;color:var(--muted);margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
     .sources p{margin:0 0 7px}
     .sources strong{color:var(--ink)}
@@ -311,6 +325,24 @@
       <div class="bottom-line">
         <strong>One standard, set now: warm light — 2700K or lower — for every streetlight replacement in East Grand Rapids.</strong>
         <p>Plus two small things: swap the harshest white outliers early instead of waiting out their lifespan, and publish the full inventory — the color of what's already up, and a count of the city's own lights — so the next decision starts from facts, not a blank page.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="ai-title">
+      <p class="section-kicker">7 — Opinion</p>
+      <h2 id="ai-title">What the AI recommends</h2>
+      <div class="opinion-box">
+        <span class="opinion-tag">Opinion — not city data</span>
+        <p class="opinion-note">Everything above is sourced fact. This section is judgment: the recommendation of the AI that helped compile this page, kept separate from the numbers.</p>
+        <ol class="recs">
+          <li><strong>Set the standard now, while it's free.</strong> Every sodium light Consumers replaces becomes an LED. A warm standard — 2700K or lower — adopted today costs ≈ $0 and decides the color of 210 future lights before they go up.</li>
+          <li><strong>Don't pay for a mass swap.</strong> Replacing working LEDs early ($74,910–$272,400) is the worst-value version of this idea. Swap only the harshest white outliers — the corners residents actually complain about — inside the existing $132,000-a-year street-lighting budget.</li>
+          <li><strong>Publish the inventory.</strong> One page listing every light, its owner, and its color temperature ends this argument permanently. Right now, nobody can even say how many harsh-white lights there are.</li>
+        </ol>
+        <h3 class="votes-title">AI votes</h3>
+        <ul class="votes">
+          <li><span class="vote-name">Muse (Spark)</span><span class="vote-verdict">Yes</span> — <span class="vote-quote">“The rare civic upgrade that's free if you set the spec before the conversions happen — and the costliest version is the one nobody's proposing.”</span></li>
+        </ul>
       </div>
     </section>
 
