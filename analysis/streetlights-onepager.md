@@ -8,7 +8,7 @@
 ## Purpose
 
 A single-page, print-friendly resident explainer supporting a request that East Grand
-Rapids standardize on warm streetlight color (2700K or lower) for all future
+Rapids standardize on warm streetlight color (3000K or lower) for all future
 replacements, and swap the harshest white LED outliers early. It follows the house
 rules of this repo's public pages: plain language, nonpartisan, every number sourced,
 the author's own arithmetic labeled "inferred," and known gaps printed as gaps rather
@@ -27,9 +27,9 @@ than filled with estimates.
 | City-owned lights (incl. Gaslight Village) | **Count not published** — page prints the gap, never a total | City streetlights page (eastgrmi.gov/240/Streetlights) confirms city ownership; no inventory count exists in the budget, ACFR, commission packets, or city website |
 | City-owned retrofit detail | 92 luminaries, final phase, Lakeside Dr.; three-year city retrofit completed 2017 | City Commission packet, May 1, 2017 (La Fave memo 3/20/2017) |
 | Color temperature of existing LEDs | **Not published anywhere** — page prints the gap | GIS layer has no CCT field; no city document states a split |
-| General Fund balance (FY2026) | $6,400,843 | FY2026 ACFR (year ended 6/30/2026), pp. 18/20, in Dec. 7, 2026 commission packet |
-| General Fund unassigned balance | $6,155,632 (37.72% of GF expenditures + transfers out; policy floor 20–25%) | FY2026 ACFR, MD&A + p. 18 |
-| Total governmental fund balances | $8,026,203 | FY2026 ACFR, p. 18 |
+| General Fund balance (FY2026) | $6,400,843 | FY2026 ACFR (year ended 6/30/2026), pp. 18/20, in Dec. 7, 2026 commission packet. **Removed from the page Dec. 8, 2026** (streetlight-only scope — see update note below) |
+| General Fund unassigned balance | $6,155,632 (37.72% of GF expenditures + transfers out; policy floor 20–25%) | FY2026 ACFR, MD&A + p. 18. Still on the page, but only as the cost section's yardstick (scenario percentages + reserve comparison chart) |
+| Total governmental fund balances | $8,026,203 | FY2026 ACFR, p. 18. **Removed from the page Dec. 8, 2026** (same scope change) |
 | Street lighting budget FY2026-27 | $132,000 | City Q1 FY2026-27 financial report, Oct. 19, 2026 commission packet |
 | Street lighting actual FY2025 | $118,721 (electric service $102,705 of it) | City GL detail FY2025 (FOIA), Dept 101-448 |
 | Per-fixture swap benchmark | $330–$1,200 installed | Documented municipal projects compiled by ThePricer: Marshfield WI (July 2024) ~$331/light actual; Wheaton IL (July 2025) ~$1,154/light decorative installed. Cross-check: Grand Rapids 2018 LED program ≈ $449/fixture (Government Technology) |
@@ -69,7 +69,9 @@ spatial filter (`geometryType=esriGeometryPolygon`, `spatialRel=esriSpatialRelIn
 2. **No combined citywide light total.** City-owned count is unpublished. The page
    prints "437 Consumers lights + city-owned lights (count not published)" in
    substance. A FOIA to EGR Public Works for the city's streetlight inventory is
-   the only way to close this gap.
+   the only way to close this gap. **(Dec. 8, 2026: David declined the FOIA
+   route — the gap stays printed on the page as-is. Do not file one unless he
+   reverses this.)**
 3. **Benchmark costs are not quotes.** The 437 lights are Consumers' fixtures; the
    city cannot swap them unilaterally. Early swaps of working fixtures are
    fee-based and priced by a Consumers quote (its "Lighting the Way" guide;
@@ -109,19 +111,65 @@ spatial filter (`geometryType=esriGeometryPolygon`, `spatialRel=esriSpatialRelIn
   standardize at replacement ≈ $0. At the Grand Rapids midpoint (~$449/fixture):
   227 LEDs ≈ $101,923; all 437 ≈ $196,213.
 
-## Addendum (Dec. 8, 2026): "What else the city is paying for" section
+## Addendum (Dec. 8, 2026): "What else the city is paying for" section — REMOVED
 
-Added at David's request — neutral context, explicitly not a ranking. All figures
-from the FY2026 ACFR governmental-funds and proprietary-funds statements:
+This section (roads, public safety, water & sewer, parks bonds, debt, pension/OPEB,
+all from the FY2026 ACFR) was added and then **removed the same day on David's
+instruction: "this is a streetlight discussion only."** Do not re-add it. The page
+covers streetlights only: the lights, the gaps, the street-lighting budget, the
+costs, the ask, the recommendation, the resolution. The General Fund unassigned
+balance ($6,155,632) stays on the page **only** as the yardstick in the cost
+section (scenario percentages and the reserve comparison chart). At the same
+time, the old section 3 ("What East Grand Rapids has") was slimmed to the
+street-lighting budget alone ($132,000 FY2026-27 budget; $118,721 FY2025 actual,
+of which $102,705 electric service), and the hero metric that showed the $6.16M
+reserve now shows the $132,000 street-lighting budget instead. The removed
+section's ACFR figures remain documented in `~/workspace/egr-streetlights/research.md`
+if they are ever needed for a different page.
 
-| Item on the page | Figure | ACFR detail |
-|---|---|---|
-| Roads | $6.07M spent FY2026 | Major Streets Fund expenditures $3,572,313 + Local Streets Fund $2,497,324 = $6,069,637 |
-| Public safety | $5.88M/yr | General Fund public safety expenditures FY2026: $5,876,645 (largest GF current category) |
-| Water and sewer | $5.07M/yr | Water & Sewer enterprise fund operating expenses FY2026: $5,067,422 (revenue from charges: $5,424,293) |
-| Parks bond projects | $1.75M spent FY2026; $1.46M remaining | Capital Project Parks fund: expenditures $1,750,581; ending fund balance $1,457,354 (2022 parks bond proceeds) |
-| Debt payments | $1.14M in FY2026 | Governmental debt service: principal $780,000 + interest $359,181 = $1,139,181; governmental debt outstanding $9,839,016; Parks Millage (2022 GO bonds) and Playground Millage (2025 GO bonds) funds both run to FY2042 |
-| Pension + retiree health | $6.49M owed | MD&A long-term liabilities: net pension liability $2,746,434 + OPEB liability $3,746,515 = $6,492,949 |
+## Update (Dec. 8, 2026): standard changed to 3000K; map and draft resolution added
+
+**3000K, not 2700K.** The proposed standard was changed from "2700K or lower" to
+"3000K or lower" everywhere on the page (standfirst, cost table, the ask, the
+ownership caveat, the AI recommendation, meta description). Reason, stated on the
+page in "The ask": 3000K is the warmest fixture Consumers Energy offers as
+standard — their "yellow" option, already their standard replacement when a
+sodium post-top fails. 2700K exists only as a special order under Consumers'
+GU-LED tariff, at an extra monthly charge per light, so a 2700K ask would have
+broken the page's "≈ $0 at replacement" point. Historical references are
+unchanged (old sodium ≈ 2200K). The only remaining "2700K" text on the page is
+that explanation sentence — it is not proposal language.
+
+**Map.** Section 1 now carries an inline-SVG map generated from
+`egr-lights.geojson` + `egr-boundary.geojson` (no external tiles or libraries):
+the OSM boundary polygon as an outline, one dot per light colored by `LAMPTYPE`
+(LED + LEDY = 227, pale blue; HPS = 207, warm amber; MV = 3, muted gray),
+projected equirectangularly with a cos(latitude) longitude correction, with
+small labels for Reeds Lake, Wealthy St, Lake Dr, Breton Rd, and Plymouth Ave,
+and a legend with the counts. Caption states the data is Consumers' own GIS
+inventory (Dec. 2026) and that city-owned lights are not in it. To regenerate,
+re-run the projection over a fresh GIS pull and recount by `LAMPTYPE` — the dot
+counts must match the fleet counts exactly.
+
+**Draft resolution.** A new final section, "The ask, in words the commission can
+adopt," presents a three-clause draft, labeled as a draft offered for the
+commission's use and not an official city document. As published:
+
+1. The City Commission requests that Consumers Energy specify LED streetlight
+   fixtures of 3000K or lower for all replacements and new installations within
+   the City of East Grand Rapids;
+2. directs the City Manager to make that request in writing and report back on
+   Consumers' response;
+3. and requests a published inventory of every streetlight in the city —
+   location, owner, fixture type, and color temperature — updated as
+   replacements occur.
+
+**Declined additions (David, Dec. 8, 2026).** Two things were considered and
+rejected; do not add them: (1) a FOIA to Public Works for the city-owned
+streetlight inventory (see the note in "What is unknown," item 2); (2) savings
+math — no LED-conversion savings estimate and no rent-vs-own cost comparison
+appears on the page, even though the underlying figures exist in the research.
+The page's cost content is limited to the fixture-swap benchmark scenarios.
 
 ## Opinion section (added Dec. 8, 2026): "What the AI recommends"
 
@@ -137,7 +185,7 @@ street-lighting budget).
 The recommendation as published:
 
 1. **Set the standard now, while it's free.** Every sodium light Consumers
-   replaces becomes an LED. A warm standard — 2700K or lower — adopted today
+   replaces becomes an LED. A warm standard — 3000K or lower — adopted today
    costs ≈ $0 and decides the color of 210 future lights before they go up.
 2. **Don't pay for a mass swap.** Replacing working LEDs early
    ($74,910–$272,400) is the worst-value version of this idea. Swap only the

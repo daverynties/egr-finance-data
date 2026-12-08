@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="A one-page fact sheet: how many streetlights East Grand Rapids has, what type they are, what the city can afford, what else the city is paying for, and what it would cost to make new lights warm (2700K) instead of harsh white. Sourced from Consumers Energy's own inventory and the city's audited financial report." />
+  <meta name="description" content="A one-page fact sheet: how many streetlights East Grand Rapids has, what type they are, what the city can afford, what else the city is paying for, and what it would cost to make new lights warm (3000K) instead of harsh white. Sourced from Consumers Energy's own inventory and the city's audited financial report." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://egr-finance.vercel.app/streetlights/" />
   <meta property="og:title" content="EGR Streetlights: The Case for Warm Light" />
@@ -106,12 +106,6 @@
     td.num,th.num{text-align:right;white-space:nowrap}
     .zero{color:var(--teal);font-weight:700}
     .inferred{font-size:.7rem;font-weight:700;color:var(--amber);white-space:nowrap}
-    .plate{list-style:none;margin:14px 0 0;padding:0;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
-    .plate li{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:baseline}
-    .plate li:last-child{border-bottom:0}
-    .plate .item{font-weight:650}
-    .plate .fig{font-weight:700;color:var(--navy);white-space:nowrap;font-size:1.02rem}
-    .plate .note{grid-column:1/-1;color:var(--muted);font-size:.85rem;margin:0}
     .caveat{margin:16px 0 0;padding:14px 16px;background:var(--surface-2);border:1px solid var(--line);font-size:.88rem;color:var(--muted)}
     .caveat strong{color:var(--ink)}
     .bottom-line{margin:18px 0 0;padding:18px 20px;background:var(--warm-soft);border-left:4px solid var(--warm)}
@@ -124,6 +118,23 @@
     .recs li{margin:0 0 10px;font-size:.95rem}
     .recs li:last-child{margin-bottom:0}
     .recs strong{color:var(--ink)}
+    .map-svg{display:block;width:100%;height:auto}
+    .map-boundary{fill:var(--surface-2);stroke:var(--navy);stroke-width:1.5}
+    .map-led{fill:#86b4d8}
+    .map-hps{fill:var(--warm)}
+    .map-mv{fill:var(--line-strong)}
+    .map-label{fill:var(--muted);font-size:12.5px;font-family:"Source Sans 3",sans-serif;letter-spacing:.02em}
+    .map-lake{font-style:italic}
+    .map-legend{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font-size:.85rem;color:var(--muted)}
+    .map-legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+    .dot-led{background:#86b4d8}
+    .dot-hps{background:var(--warm)}
+    .dot-mv{background:var(--line-strong)}
+    .resolution{margin:16px 0 0;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--navy);box-shadow:var(--shadow)}
+    .draft-tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--navy);background:var(--surface-2);border:1px solid var(--line-strong);padding:3px 8px;border-radius:999px}
+    .resolution ol{margin:12px 0 4px;padding-left:22px}
+    .resolution li{margin:0 0 8px;font-size:.96rem}
+    .resolution li:last-child{margin-bottom:0}
     .sources{font-size:.78rem;color:var(--muted);margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
     .sources p{margin:0 0 7px}
     .sources strong{color:var(--ink)}
@@ -139,7 +150,7 @@
       body{font-size:11.5pt;background:#fff}
       main{padding:6px 0 0;max-width:none}
       section{margin-top:14px;padding-top:12px}
-      .metric,.panel,.chart-wrap,.table-wrap,.plate{box-shadow:none}
+      .metric,.panel,.chart-wrap,.table-wrap{box-shadow:none}
       a{color:inherit;text-decoration:none}
     }
   </style>
@@ -155,13 +166,13 @@
   <main>
     <p class="eyebrow">Fact sheet — East Grand Rapids streetlights</p>
     <h1>437 streetlights. Half are already LED. <span class="accent">Nobody publishes what color they are.</span></h1>
-    <p class="standfirst">Every sodium light in East Grand Rapids will eventually be replaced by an LED. The decision in front of the city is whether those replacements glow <strong>warm (2700K, like the old lights)</strong> or <strong>harsh white (4000K)</strong> — and that decision is cheapest before the replacements roll, not after. All the numbers are on this page.</p>
+    <p class="standfirst">Every sodium light in East Grand Rapids will eventually be replaced by an LED. The decision in front of the city is whether those replacements glow <strong>warm (3000K)</strong> or <strong>harsh white (4000K)</strong> — and that decision is cheapest before the replacements roll, not after. All the numbers are on this page.</p>
 
     <div class="metric-grid">
       <div class="metric"><b>437</b><span>streetlights in city limits, maintained by Consumers Energy</span></div>
       <div class="metric"><b>227</b><span>already LED — 52% of the fleet</span></div>
       <div class="metric"><b class="warm">210</b><span>sodium / mercury lights still up — all will convert to LED</span></div>
-      <div class="metric"><b>$6.16M</b><span>city reserve (General Fund unassigned, FY2026 audited)</span></div>
+      <div class="metric"><b>$132,000</b><span>street lighting budget for FY2026-27 (FY2025 actual: $118,721)</span></div>
     </div>
 
     <section aria-labelledby="fleet-title">
@@ -195,6 +206,26 @@
         </svg>
       </div>
       <p class="lede" style="margin-top:14px">The 207 sodium lights are the warm orange glow. Consumers is retiring that technology: as those lights fail or age out, LEDs go up in their place. <strong>Once a street converts, its color is set for the life of the fixture.</strong></p>
+      <div class="chart-wrap">
+        <p class="chart-title">Where the lights are — all 437, mapped</p>
+        <p class="chart-note">Each dot is one streetlight, plotted from Consumers Energy's own GIS inventory (December 2026). City-owned lights are not in this data.</p>
+        <svg class="map-svg" viewBox="0 0 720 716" role="img" aria-label="Map of East Grand Rapids showing all 437 Consumers Energy streetlights: 227 LED in pale blue, 207 sodium in amber, 3 mercury vapor in gray.">
+          <polygon class="map-boundary" points="24.0,88.8 24.3,140.5 24.3,142.7 24.4,144.0 24.4,161.3 24.4,164.2 24.4,166.0 25.0,220.9 25.0,222.7 25.0,224.3 25.5,302.8 25.5,303.2 25.6,335.7 25.7,344.6 25.7,347.2 25.8,368.2 26.1,390.1 26.4,417.2 26.6,437.3 26.8,463.7 40.7,463.8 44.6,463.8 81.1,463.5 103.4,463.6 110.1,463.4 117.1,463.4 124.7,463.4 185.4,463.4 187.8,511.9 189.0,530.4 200.6,530.6 222.9,530.3 240.2,530.1 242.8,580.5 244.1,610.3 240.9,610.4 237.2,610.5 237.3,633.7 237.3,651.9 204.4,650.8 195.2,650.5 195.6,670.8 195.7,690.6 227.4,690.8 286.0,690.7 358.2,690.1 397.0,690.6 433.7,691.4 434.5,691.4 446.7,691.6 452.6,691.7 471.6,692.0 478.9,692.0 517.9,692.0 514.9,611.9 525.6,612.2 561.7,613.3 651.5,613.3 651.2,588.8 672.7,568.7 696.0,556.9 695.1,534.3 670.6,534.1 670.3,485.1 678.3,479.1 683.6,476.5 668.3,461.3 669.1,460.1 676.1,460.0 678.8,459.9 680.7,459.8 682.2,459.5 683.7,459.1 685.1,458.2 686.4,456.9 688.2,454.7 689.7,452.0 690.9,449.1 692.6,442.4 681.9,444.2 679.0,438.3 670.1,440.0 670.0,385.6 670.0,348.7 666.0,270.1 664.9,232.4 664.9,231.6 664.1,117.3 659.6,115.6 653.8,113.3 624.3,102.3 607.9,95.7 584.6,86.7 583.2,86.3 551.5,74.2 533.1,67.3 504.8,56.6 497.0,53.6 484.6,49.1 467.5,42.7 463.4,41.2 458.9,39.5 446.6,34.4 432.7,26.8 428.6,24.0 428.6,24.0 413.7,25.0 411.6,25.1 389.4,26.2 386.4,26.6 382.3,27.3 377.1,28.4 372.2,29.7 365.9,31.4 344.5,37.8 339.7,39.3 317.6,45.9 314.4,46.9 303.8,50.0 281.1,56.9 275.4,58.5 258.7,63.8 252.6,65.6 241.9,68.7 231.3,71.3 228.6,71.6 225.9,71.9 220.8,72.2 215.8,72.6 204.9,73.4 201.5,73.5 198.9,73.8 195.9,74.2 180.0,76.0 156.7,78.0 149.0,78.5 141.0,79.3 134.6,79.8 107.1,82.0 71.4,85.0 61.4,85.8 53.8,86.5 38.0,87.7 36.5,87.8 24.0,88.8"></polygon>
+          <g class="map-led"><circle cx="295.8" cy="347.5" r="3.3"/><circle cx="155.2" cy="172.6" r="3.3"/><circle cx="70.4" cy="106.2" r="3.3"/><circle cx="52.9" cy="129.0" r="3.3"/><circle cx="572.0" cy="460.2" r="3.3"/><circle cx="140.2" cy="325.5" r="3.3"/><circle cx="58.5" cy="320.0" r="3.3"/><circle cx="155.2" cy="209.5" r="3.3"/><circle cx="540.0" cy="486.5" r="3.3"/><circle cx="350.7" cy="452.3" r="3.3"/><circle cx="457.6" cy="78.6" r="3.3"/><circle cx="97.0" cy="449.5" r="3.3"/><circle cx="243.7" cy="488.3" r="3.3"/><circle cx="73.3" cy="237.1" r="3.3"/><circle cx="370.1" cy="390.4" r="3.3"/><circle cx="454.6" cy="533.9" r="3.3"/><circle cx="35.2" cy="159.0" r="3.3"/><circle cx="207.3" cy="443.8" r="3.3"/><circle cx="37.4" cy="287.4" r="3.3"/><circle cx="588.5" cy="158.3" r="3.3"/><circle cx="606.4" cy="485.9" r="3.3"/><circle cx="259.3" cy="423.6" r="3.3"/><circle cx="81.2" cy="394.7" r="3.3"/><circle cx="252.4" cy="257.1" r="3.3"/><circle cx="73.1" cy="208.2" r="3.3"/><circle cx="509.1" cy="511.6" r="3.3"/><circle cx="38.0" cy="204.6" r="3.3"/><circle cx="313.5" cy="337.7" r="3.3"/><circle cx="259.7" cy="550.1" r="3.3"/><circle cx="215.5" cy="292.7" r="3.3"/><circle cx="404.3" cy="486.4" r="3.3"/><circle cx="506.9" cy="397.1" r="3.3"/><circle cx="185.9" cy="384.2" r="3.3"/><circle cx="152.3" cy="421.8" r="3.3"/><circle cx="278.5" cy="148.7" r="3.3"/><circle cx="402.4" cy="429.9" r="3.3"/><circle cx="35.2" cy="110.6" r="3.3"/><circle cx="357.0" cy="375.7" r="3.3"/><circle cx="107.6" cy="331.0" r="3.3"/><circle cx="330.5" cy="574.5" r="3.3"/><circle cx="407.8" cy="532.6" r="3.3"/><circle cx="189.6" cy="206.3" r="3.3"/><circle cx="85.8" cy="322.5" r="3.3"/><circle cx="328.5" cy="381.2" r="3.3"/><circle cx="402.2" cy="399.4" r="3.3"/><circle cx="52.7" cy="96.8" r="3.3"/><circle cx="155.4" cy="225.9" r="3.3"/><circle cx="529.6" cy="67.4" r="3.3"/><circle cx="485.2" cy="489.1" r="3.3"/><circle cx="73.4" cy="249.8" r="3.3"/><circle cx="38.2" cy="216.1" r="3.3"/><circle cx="277.9" cy="423.6" r="3.3"/><circle cx="254.2" cy="190.9" r="3.3"/><circle cx="632.5" cy="248.1" r="3.3"/><circle cx="622.9" cy="459.8" r="3.3"/><circle cx="478.2" cy="373.4" r="3.3"/><circle cx="52.3" cy="385.4" r="3.3"/><circle cx="558.7" cy="411.1" r="3.3"/><circle cx="75.8" cy="301.4" r="3.3"/><circle cx="35.4" cy="140.5" r="3.3"/><circle cx="584.4" cy="107.1" r="3.3"/><circle cx="79.6" cy="318.8" r="3.3"/><circle cx="367.1" cy="354.5" r="3.3"/><circle cx="349.4" cy="533.3" r="3.3"/><circle cx="386.1" cy="71.1" r="3.3"/><circle cx="620.3" cy="115.3" r="3.3"/><circle cx="96.3" cy="317.9" r="3.3"/><circle cx="268.6" cy="442.7" r="3.3"/><circle cx="73.7" cy="262.8" r="3.3"/><circle cx="520.6" cy="564.6" r="3.3"/><circle cx="110.2" cy="221.8" r="3.3"/><circle cx="606.3" cy="509.5" r="3.3"/><circle cx="73.4" cy="218.0" r="3.3"/><circle cx="104.9" cy="301.1" r="3.3"/><circle cx="551.7" cy="227.3" r="3.3"/><circle cx="196.3" cy="500.5" r="3.3"/><circle cx="621.9" cy="388.9" r="3.3"/><circle cx="137.6" cy="384.2" r="3.3"/><circle cx="402.7" cy="448.4" r="3.3"/><circle cx="496.3" cy="531.9" r="3.3"/><circle cx="100.9" cy="140.6" r="3.3"/><circle cx="243.9" cy="196.1" r="3.3"/><circle cx="267.3" cy="189.7" r="3.3"/><circle cx="105.9" cy="307.8" r="3.3"/><circle cx="79.7" cy="188.6" r="3.3"/><circle cx="222.0" cy="223.9" r="3.3"/><circle cx="206.8" cy="170.4" r="3.3"/><circle cx="79.8" cy="426.3" r="3.3"/><circle cx="106.4" cy="192.6" r="3.3"/><circle cx="440.4" cy="401.3" r="3.3"/><circle cx="456.2" cy="512.7" r="3.3"/><circle cx="35.6" cy="96.0" r="3.3"/><circle cx="559.7" cy="198.4" r="3.3"/><circle cx="539.9" cy="534.9" r="3.3"/><circle cx="235.3" cy="212.7" r="3.3"/><circle cx="232.3" cy="228.5" r="3.3"/><circle cx="534.1" cy="460.7" r="3.3"/><circle cx="310.2" cy="528.5" r="3.3"/><circle cx="259.0" cy="210.8" r="3.3"/><circle cx="589.2" cy="259.8" r="3.3"/><circle cx="106.4" cy="172.3" r="3.3"/><circle cx="509.0" cy="488.9" r="3.3"/><circle cx="40.4" cy="320.5" r="3.3"/><circle cx="478.7" cy="531.8" r="3.3"/><circle cx="108.7" cy="448.2" r="3.3"/><circle cx="220.6" cy="278.0" r="3.3"/><circle cx="303.0" cy="504.9" r="3.3"/><circle cx="98.6" cy="221.1" r="3.3"/><circle cx="458.0" cy="60.8" r="3.3"/><circle cx="217.9" cy="317.8" r="3.3"/><circle cx="62.0" cy="152.5" r="3.3"/><circle cx="266.6" cy="197.2" r="3.3"/><circle cx="106.2" cy="126.6" r="3.3"/><circle cx="404.9" cy="561.7" r="3.3"/><circle cx="38.0" cy="193.0" r="3.3"/><circle cx="349.7" cy="404.0" r="3.3"/><circle cx="557.4" cy="372.2" r="3.3"/><circle cx="70.5" cy="123.5" r="3.3"/><circle cx="236.9" cy="383.9" r="3.3"/><circle cx="35.5" cy="125.7" r="3.3"/><circle cx="335.7" cy="91.7" r="3.3"/><circle cx="358.5" cy="73.4" r="3.3"/><circle cx="544.2" cy="572.8" r="3.3"/><circle cx="63.5" cy="340.8" r="3.3"/><circle cx="302.5" cy="461.6" r="3.3"/><circle cx="401.8" cy="462.6" r="3.3"/><circle cx="521.5" cy="409.7" r="3.3"/><circle cx="88.6" cy="356.0" r="3.3"/><circle cx="248.7" cy="255.3" r="3.3"/><circle cx="253.6" cy="251.4" r="3.3"/><circle cx="589.1" cy="183.4" r="3.3"/><circle cx="241.9" cy="541.7" r="3.3"/><circle cx="473.3" cy="419.1" r="3.3"/><circle cx="408.7" cy="26.4" r="3.3"/><circle cx="41.6" cy="343.8" r="3.3"/><circle cx="313.5" cy="323.8" r="3.3"/><circle cx="177.9" cy="221.2" r="3.3"/><circle cx="128.2" cy="212.3" r="3.3"/><circle cx="348.4" cy="513.5" r="3.3"/><circle cx="564.4" cy="573.1" r="3.3"/><circle cx="40.6" cy="427.3" r="3.3"/><circle cx="85.8" cy="378.0" r="3.3"/><circle cx="279.6" cy="58.5" r="3.3"/><circle cx="436.2" cy="460.4" r="3.3"/><circle cx="497.9" cy="140.0" r="3.3"/><circle cx="519.5" cy="536.8" r="3.3"/><circle cx="74.0" cy="286.3" r="3.3"/><circle cx="295.7" cy="357.3" r="3.3"/><circle cx="80.3" cy="171.4" r="3.3"/><circle cx="378.7" cy="374.8" r="3.3"/><circle cx="74.0" cy="276.2" r="3.3"/><circle cx="412.3" cy="318.2" r="3.3"/><circle cx="105.6" cy="109.3" r="3.3"/><circle cx="286.1" cy="461.3" r="3.3"/><circle cx="130.3" cy="231.7" r="3.3"/><circle cx="90.3" cy="215.3" r="3.3"/><circle cx="37.8" cy="264.2" r="3.3"/><circle cx="61.9" cy="170.0" r="3.3"/><circle cx="548.9" cy="187.4" r="3.3"/><circle cx="264.3" cy="492.2" r="3.3"/><circle cx="418.9" cy="430.1" r="3.3"/><circle cx="371.1" cy="595.8" r="3.3"/><circle cx="51.7" cy="186.9" r="3.3"/><circle cx="50.8" cy="221.4" r="3.3"/><circle cx="208.5" cy="157.3" r="3.3"/><circle cx="321.6" cy="461.4" r="3.3"/><circle cx="618.4" cy="531.6" r="3.3"/><circle cx="141.4" cy="162.9" r="3.3"/><circle cx="187.3" cy="443.7" r="3.3"/><circle cx="584.6" cy="230.9" r="3.3"/><circle cx="229.0" cy="224.6" r="3.3"/><circle cx="562.0" cy="244.4" r="3.3"/><circle cx="294.1" cy="590.8" r="3.3"/><circle cx="73.4" cy="226.5" r="3.3"/><circle cx="608.8" cy="371.5" r="3.3"/><circle cx="295.2" cy="423.4" r="3.3"/><circle cx="59.1" cy="301.5" r="3.3"/><circle cx="292.7" cy="528.5" r="3.3"/><circle cx="201.3" cy="209.6" r="3.3"/><circle cx="89.6" cy="140.6" r="3.3"/><circle cx="312.7" cy="423.6" r="3.3"/><circle cx="45.7" cy="162.5" r="3.3"/><circle cx="50.7" cy="283.6" r="3.3"/><circle cx="129.1" cy="436.9" r="3.3"/><circle cx="260.6" cy="568.9" r="3.3"/><circle cx="451.3" cy="486.0" r="3.3"/><circle cx="410.3" cy="352.0" r="3.3"/><circle cx="38.6" cy="434.9" r="3.3"/><circle cx="465.8" cy="461.7" r="3.3"/><circle cx="549.5" cy="510.3" r="3.3"/><circle cx="36.2" cy="220.9" r="3.3"/><circle cx="307.1" cy="474.8" r="3.3"/><circle cx="211.5" cy="418.1" r="3.3"/><circle cx="301.0" cy="510.7" r="3.3"/><circle cx="580.0" cy="531.2" r="3.3"/><circle cx="313.0" cy="381.4" r="3.3"/><circle cx="153.8" cy="238.5" r="3.3"/><circle cx="272.7" cy="265.7" r="3.3"/><circle cx="585.0" cy="245.9" r="3.3"/><circle cx="266.0" cy="278.5" r="3.3"/><circle cx="279.9" cy="168.1" r="3.3"/><circle cx="257.2" cy="384.0" r="3.3"/><circle cx="605.5" cy="459.8" r="3.3"/><circle cx="242.4" cy="550.2" r="3.3"/><circle cx="586.2" cy="89.0" r="3.3"/><circle cx="219.3" cy="384.1" r="3.3"/><circle cx="39.1" cy="414.1" r="3.3"/><circle cx="406.7" cy="378.6" r="3.3"/><circle cx="492.1" cy="382.1" r="3.3"/><circle cx="447.5" cy="97.8" r="3.3"/><circle cx="47.8" cy="301.6" r="3.3"/><circle cx="81.2" cy="197.7" r="3.3"/><circle cx="71.7" cy="171.3" r="3.3"/><circle cx="237.4" cy="363.3" r="3.3"/><circle cx="418.3" cy="460.7" r="3.3"/><circle cx="35.2" cy="151.2" r="3.3"/><circle cx="313.2" cy="352.0" r="3.3"/><circle cx="76.2" cy="221.5" r="3.3"/><circle cx="278.4" cy="356.2" r="3.3"/><circle cx="74.2" cy="298.1" r="3.3"/><circle cx="499.9" cy="435.8" r="3.3"/><circle cx="381.3" cy="579.2" r="3.3"/><circle cx="107.9" cy="373.6" r="3.3"/><circle cx="313.7" cy="544.7" r="3.3"/><circle cx="453.8" cy="557.5" r="3.3"/><circle cx="332.6" cy="528.3" r="3.3"/><circle cx="67.5" cy="199.1" r="3.3"/></g>
+          <g class="map-hps"><circle cx="177.5" cy="203.4" r="3.3"/><circle cx="108.3" cy="286.7" r="3.3"/><circle cx="466.3" cy="489.5" r="3.3"/><circle cx="105.7" cy="139.8" r="3.3"/><circle cx="108.2" cy="275.7" r="3.3"/><circle cx="49.7" cy="414.3" r="3.3"/><circle cx="108.0" cy="236.3" r="3.3"/><circle cx="531.6" cy="144.8" r="3.3"/><circle cx="278.5" cy="381.6" r="3.3"/><circle cx="215.3" cy="308.6" r="3.3"/><circle cx="257.0" cy="170.1" r="3.3"/><circle cx="349.3" cy="375.7" r="3.3"/><circle cx="277.2" cy="545.7" r="3.3"/><circle cx="193.0" cy="327.3" r="3.3"/><circle cx="217.9" cy="360.6" r="3.3"/><circle cx="666.6" cy="459.7" r="3.3"/><circle cx="107.8" cy="346.1" r="3.3"/><circle cx="273.9" cy="299.3" r="3.3"/><circle cx="369.4" cy="481.3" r="3.3"/><circle cx="296.0" cy="340.6" r="3.3"/><circle cx="408.4" cy="505.4" r="3.3"/><circle cx="487.8" cy="461.4" r="3.3"/><circle cx="425.7" cy="559.5" r="3.3"/><circle cx="29.6" cy="370.3" r="3.3"/><circle cx="520.0" cy="447.8" r="3.3"/><circle cx="273.5" cy="324.0" r="3.3"/><circle cx="140.7" cy="369.7" r="3.3"/><circle cx="219.8" cy="285.4" r="3.3"/><circle cx="538.1" cy="155.0" r="3.3"/><circle cx="357.6" cy="391.1" r="3.3"/><circle cx="622.8" cy="248.6" r="3.3"/><circle cx="506.8" cy="597.4" r="3.3"/><circle cx="370.9" cy="439.2" r="3.3"/><circle cx="436.8" cy="55.3" r="3.3"/><circle cx="286.4" cy="545.3" r="3.3"/><circle cx="116.8" cy="224.1" r="3.3"/><circle cx="76.8" cy="207.1" r="3.3"/><circle cx="73.1" cy="380.1" r="3.3"/><circle cx="234.9" cy="251.9" r="3.3"/><circle cx="385.0" cy="424.0" r="3.3"/><circle cx="48.0" cy="372.8" r="3.3"/><circle cx="215.1" cy="341.6" r="3.3"/><circle cx="426.9" cy="89.1" r="3.3"/><circle cx="482.5" cy="407.0" r="3.3"/><circle cx="564.3" cy="530.7" r="3.3"/><circle cx="608.4" cy="96.0" r="3.3"/><circle cx="580.5" cy="416.8" r="3.3"/><circle cx="295.3" cy="545.5" r="3.3"/><circle cx="210.3" cy="217.4" r="3.3"/><circle cx="111.0" cy="145.9" r="3.3"/><circle cx="278.7" cy="336.3" r="3.3"/><circle cx="589.5" cy="217.2" r="3.3"/><circle cx="375.9" cy="509.9" r="3.3"/><circle cx="227.0" cy="272.1" r="3.3"/><circle cx="484.1" cy="68.2" r="3.3"/><circle cx="259.3" cy="150.5" r="3.3"/><circle cx="140.5" cy="347.1" r="3.3"/><circle cx="493.9" cy="158.3" r="3.3"/><circle cx="409.6" cy="338.1" r="3.3"/><circle cx="243.3" cy="567.8" r="3.3"/><circle cx="266.5" cy="461.4" r="3.3"/><circle cx="192.9" cy="253.4" r="3.3"/><circle cx="319.1" cy="492.9" r="3.3"/><circle cx="106.4" cy="155.5" r="3.3"/><circle cx="415.4" cy="73.4" r="3.3"/><circle cx="271.5" cy="563.2" r="3.3"/><circle cx="108.1" cy="248.9" r="3.3"/><circle cx="505.6" cy="580.1" r="3.3"/><circle cx="604.7" cy="531.4" r="3.3"/><circle cx="132.2" cy="418.5" r="3.3"/><circle cx="335.8" cy="401.7" r="3.3"/><circle cx="602.5" cy="387.4" r="3.3"/><circle cx="644.1" cy="406.2" r="3.3"/><circle cx="242.5" cy="443.4" r="3.3"/><circle cx="652.6" cy="428.3" r="3.3"/><circle cx="350.6" cy="559.4" r="3.3"/><circle cx="50.5" cy="264.6" r="3.3"/><circle cx="369.0" cy="375.4" r="3.3"/><circle cx="502.4" cy="94.3" r="3.3"/><circle cx="204.3" cy="259.5" r="3.3"/><circle cx="350.2" cy="423.8" r="3.3"/><circle cx="106.8" cy="395.8" r="3.3"/><circle cx="405.5" cy="597.0" r="3.3"/><circle cx="623.1" cy="418.2" r="3.3"/><circle cx="347.5" cy="470.1" r="3.3"/><circle cx="282.4" cy="590.7" r="3.3"/><circle cx="311.4" cy="560.9" r="3.3"/><circle cx="52.9" cy="111.3" r="3.3"/><circle cx="139.9" cy="395.2" r="3.3"/><circle cx="500.7" cy="125.7" r="3.3"/><circle cx="296.0" cy="327.6" r="3.3"/><circle cx="550.5" cy="75.3" r="3.3"/><circle cx="332.7" cy="481.2" r="3.3"/><circle cx="250.0" cy="91.9" r="3.3"/><circle cx="492.2" cy="87.7" r="3.3"/><circle cx="224.2" cy="461.5" r="3.3"/><circle cx="151.9" cy="394.6" r="3.3"/><circle cx="81.2" cy="140.7" r="3.3"/><circle cx="142.8" cy="207.8" r="3.3"/><circle cx="480.0" cy="579.8" r="3.3"/><circle cx="73.9" cy="332.3" r="3.3"/><circle cx="38.3" cy="301.4" r="3.3"/><circle cx="570.9" cy="374.8" r="3.3"/><circle cx="258.8" cy="531.3" r="3.3"/><circle cx="203.6" cy="485.0" r="3.3"/><circle cx="419.1" cy="414.0" r="3.3"/><circle cx="258.1" cy="326.2" r="3.3"/><circle cx="520.2" cy="392.3" r="3.3"/><circle cx="599.1" cy="240.6" r="3.3"/><circle cx="108.2" cy="263.2" r="3.3"/><circle cx="137.3" cy="357.0" r="3.3"/><circle cx="251.2" cy="267.8" r="3.3"/><circle cx="203.6" cy="384.2" r="3.3"/><circle cx="71.2" cy="154.4" r="3.3"/><circle cx="252.9" cy="222.7" r="3.3"/><circle cx="182.8" cy="203.4" r="3.3"/><circle cx="88.5" cy="301.5" r="3.3"/><circle cx="152.2" cy="405.4" r="3.3"/><circle cx="501.8" cy="57.5" r="3.3"/><circle cx="108.5" cy="298.5" r="3.3"/><circle cx="603.2" cy="432.8" r="3.3"/><circle cx="556.4" cy="527.8" r="3.3"/><circle cx="201.9" cy="521.9" r="3.3"/><circle cx="315.2" cy="110.7" r="3.3"/><circle cx="581.0" cy="573.2" r="3.3"/><circle cx="328.4" cy="544.1" r="3.3"/><circle cx="300.9" cy="316.2" r="3.3"/><circle cx="61.9" cy="164.3" r="3.3"/><circle cx="535.0" cy="176.3" r="3.3"/><circle cx="579.1" cy="259.4" r="3.3"/><circle cx="606.7" cy="598.0" r="3.3"/><circle cx="137.7" cy="315.1" r="3.3"/><circle cx="429.0" cy="355.1" r="3.3"/><circle cx="654.1" cy="247.2" r="3.3"/><circle cx="454.1" cy="581.1" r="3.3"/><circle cx="330.6" cy="333.8" r="3.3"/><circle cx="268.7" cy="296.3" r="3.3"/><circle cx="258.7" cy="177.1" r="3.3"/><circle cx="132.3" cy="399.9" r="3.3"/><circle cx="328.8" cy="364.1" r="3.3"/><circle cx="273.9" cy="212.2" r="3.3"/><circle cx="439.2" cy="83.6" r="3.3"/><circle cx="129.0" cy="426.5" r="3.3"/><circle cx="126.1" cy="153.0" r="3.3"/><circle cx="378.8" cy="390.0" r="3.3"/><circle cx="257.6" cy="353.7" r="3.3"/><circle cx="37.2" cy="249.8" r="3.3"/><circle cx="295.7" cy="381.6" r="3.3"/><circle cx="152.0" cy="430.6" r="3.3"/><circle cx="485.9" cy="427.5" r="3.3"/><circle cx="407.7" cy="580.2" r="3.3"/><circle cx="601.1" cy="570.3" r="3.3"/><circle cx="349.4" cy="383.1" r="3.3"/><circle cx="402.3" cy="414.9" r="3.3"/><circle cx="256.6" cy="299.9" r="3.3"/><circle cx="421.0" cy="360.7" r="3.3"/><circle cx="501.4" cy="111.7" r="3.3"/><circle cx="172.1" cy="384.4" r="3.3"/><circle cx="30.0" cy="391.4" r="3.3"/><circle cx="237.8" cy="344.8" r="3.3"/><circle cx="128.9" cy="408.9" r="3.3"/><circle cx="178.2" cy="247.0" r="3.3"/><circle cx="351.6" cy="578.0" r="3.3"/><circle cx="52.5" cy="163.6" r="3.3"/><circle cx="272.4" cy="133.6" r="3.3"/><circle cx="284.2" cy="305.4" r="3.3"/><circle cx="438.4" cy="422.0" r="3.3"/><circle cx="491.2" cy="400.6" r="3.3"/><circle cx="570.0" cy="205.7" r="3.3"/><circle cx="584.0" cy="380.0" r="3.3"/><circle cx="40.7" cy="373.0" r="3.3"/><circle cx="349.4" cy="458.9" r="3.3"/><circle cx="241.5" cy="531.2" r="3.3"/><circle cx="289.9" cy="486.6" r="3.3"/><circle cx="439.7" cy="330.4" r="3.3"/><circle cx="520.4" cy="170.1" r="3.3"/><circle cx="169.1" cy="425.0" r="3.3"/><circle cx="537.8" cy="378.7" r="3.3"/><circle cx="264.1" cy="511.6" r="3.3"/><circle cx="142.5" cy="234.0" r="3.3"/><circle cx="508.5" cy="461.8" r="3.3"/><circle cx="106.4" cy="94.1" r="3.3"/><circle cx="503.2" cy="74.3" r="3.3"/><circle cx="70.3" cy="140.4" r="3.3"/><circle cx="154.0" cy="320.5" r="3.3"/><circle cx="106.6" cy="218.9" r="3.3"/><circle cx="381.0" cy="365.9" r="3.3"/><circle cx="235.2" cy="505.5" r="3.3"/><circle cx="136.9" cy="335.1" r="3.3"/><circle cx="301.6" cy="51.6" r="3.3"/><circle cx="368.0" cy="403.3" r="3.3"/><circle cx="80.3" cy="154.6" r="3.3"/><circle cx="240.8" cy="280.2" r="3.3"/><circle cx="603.9" cy="103.1" r="3.3"/><circle cx="169.3" cy="325.9" r="3.3"/><circle cx="217.3" cy="299.9" r="3.3"/><circle cx="419.0" cy="389.0" r="3.3"/><circle cx="623.9" cy="119.8" r="3.3"/><circle cx="548.8" cy="372.4" r="3.3"/><circle cx="40.6" cy="358.3" r="3.3"/><circle cx="301.7" cy="442.2" r="3.3"/><circle cx="385.2" cy="460.6" r="3.3"/><circle cx="50.4" cy="244.2" r="3.3"/><circle cx="37.0" cy="172.0" r="3.3"/><circle cx="506.3" cy="164.8" r="3.3"/><circle cx="576.9" cy="175.8" r="3.3"/><circle cx="379.9" cy="402.9" r="3.3"/></g>
+          <g class="map-mv"><circle cx="384.9" cy="441.5" r="3.3"/><circle cx="342.4" cy="339.9" r="3.3"/><circle cx="359.1" cy="578.7" r="3.3"/></g>
+          <text class="map-label map-lake" x="376.4" y="155.7" text-anchor="middle">Reeds Lake</text>
+          <text class="map-label" x="178.9" y="104.8" text-anchor="middle">Wealthy St</text>
+          <text class="map-label" x="502.8" y="361.6" text-anchor="middle">Lake Dr</text>
+          <text class="map-label" x="604.8" y="386.0" text-anchor="middle" transform="rotate(-90 604.8 386.0)">Breton Rd</text>
+          <text class="map-label" x="86.6" y="408.1" text-anchor="middle" transform="rotate(-90 86.6 408.1)">Plymouth Ave</text>
+        </svg>
+        <div class="map-legend">
+          <span><span class="dot dot-led"></span>LED — 227</span>
+          <span><span class="dot dot-hps"></span>High-pressure sodium — 207</span>
+          <span><span class="dot dot-mv"></span>Mercury vapor — 3</span>
+        </div>
+      </div>
     </section>
 
     <section aria-labelledby="unknown-title">
@@ -203,7 +234,7 @@
       <div class="two-col">
         <div class="panel">
           <h3>The color of the 227 LEDs</h3>
-          <p>No public record exists. The Consumers inventory has no color-temperature field, and no city document says how many of EGR's LEDs are 2700K vs. 4000K. Anyone quoting a split is guessing.</p>
+          <p>No public record exists. The Consumers inventory has no color-temperature field, and no city document says how many of EGR's LEDs are 3000K vs. 4000K. Anyone quoting a split is guessing.</p>
         </div>
         <div class="panel">
           <h3>The city's own lights</h3>
@@ -213,13 +244,11 @@
     </section>
 
     <section aria-labelledby="money-title">
-      <p class="section-kicker">3 — The city's money</p>
-      <h2 id="money-title">What East Grand Rapids has</h2>
-      <div class="metric-grid" style="margin-top:14px">
-        <div class="metric"><b>$6,400,843</b><span>General Fund balance, total (FY2026)</span></div>
-        <div class="metric"><b>$6,155,632</b><span>unassigned — 37.7% of GF spending; city policy floor is 20–25%</span></div>
-        <div class="metric"><b>$8,026,203</b><span>balances across all governmental funds</span></div>
-        <div class="metric"><b>$132,000</b><span>street lighting budget, FY2026-27 (FY2025 actual: $118,721)</span></div>
+      <p class="section-kicker">3 — The street-lighting budget</p>
+      <h2 id="money-title">What streetlights cost the city each year</h2>
+      <div class="metric-grid" style="grid-template-columns:1fr 1fr;margin-top:14px">
+        <div class="metric"><b>$132,000</b><span>street lighting budget, FY2026-27</span></div>
+        <div class="metric"><b>$118,721</b><span>actually spent in FY2025 — $102,705 of it was electric service (the per-light charges and power)</span></div>
       </div>
     </section>
 
@@ -234,7 +263,7 @@
           </thead>
           <tbody>
             <tr>
-              <td>Set a warm standard (2700K or lower) for every future replacement</td>
+              <td>Set a warm standard (3000K or lower) for every future replacement</td>
               <td class="num zero">≈ $0 extra</td>
               <td class="num">~0%</td>
             </tr>
@@ -270,74 +299,49 @@
         </svg>
       </div>
       <div class="caveat">
-        <strong>Ownership caveat:</strong> these are Consumers Energy's fixtures, not the city's — the totals are what replacement <em>costs</em>, not a quote for what EGR would pay. Consumers replaces failed lights with LEDs at no cost to the city, so the ≈$0 path is a <strong>specification ask</strong> (the city asks Consumers to make 2700K the EGR standard), not a purchase. Swapping working fixtures early is fee-based, priced by a Consumers quote. The city's own lights are the city's to change directly, at the same benchmark rates — once someone publishes how many there are.
+        <strong>Ownership caveat:</strong> these are Consumers Energy's fixtures, not the city's — the totals are what replacement <em>costs</em>, not a quote for what EGR would pay. Consumers replaces failed lights with LEDs at no cost to the city, so the ≈$0 path is a <strong>specification ask</strong> (the city asks Consumers to make 3000K the EGR standard), not a purchase. Swapping working fixtures early is fee-based, priced by a Consumers quote. The city's own lights are the city's to change directly, at the same benchmark rates — once someone publishes how many there are.
       </div>
     </section>
 
-    <section aria-labelledby="plate-title">
-      <p class="section-kicker">5 — Context</p>
-      <h2 id="plate-title">What else the city is paying for</h2>
-      <p class="lede">The commitments already on the books, from the same audited report (FY2026, year ended June 30, 2026). Listed as context, not as a ranking — where a light swap fits among them is for residents and the commission to judge.</p>
-      <ul class="plate">
-        <li>
-          <span class="item">Roads</span>
-          <span class="fig">$6.07M spent in FY2026</span>
-          <p class="note">Major and local street funds combined — the city's largest capital push, funded by the street millage and General Fund transfers.</p>
-        </li>
-        <li>
-          <span class="item">Public safety</span>
-          <span class="fig">$5.88M a year</span>
-          <p class="note">Police and fire, the largest single line in the General Fund (FY2026 actual).</p>
-        </li>
-        <li>
-          <span class="item">Water and sewer</span>
-          <span class="fig">$5.07M a year</span>
-          <p class="note">Cost of running the utility system in FY2026 — paid from residents' water and sewer bills, not taxes.</p>
-        </li>
-        <li>
-          <span class="item">Parks bond projects</span>
-          <span class="fig">$1.75M spent in FY2026</span>
-          <p class="note">Construction under the 2022 parks bonds; $1.46M of that fund remained at year-end, with more work scheduled. A separate 2025 bond issue covers playgrounds.</p>
-        </li>
-        <li>
-          <span class="item">Debt payments</span>
-          <span class="fig">$1.14M a year</span>
-          <p class="note">Principal and interest paid in FY2026 on $9.84M of governmental debt. The parks (2022) and playground (2025) bonds run through 2042.</p>
-        </li>
-        <li>
-          <span class="item">Pension and retiree health care</span>
-          <span class="fig">$6.49M still owed</span>
-          <p class="note">Long-term liabilities on the books at June 30, 2026: $2.75M pension + $3.75M retiree health (OPEB), paid down through annual contributions.</p>
-        </li>
-      </ul>
-    </section>
-
     <section aria-labelledby="ask-title">
-      <p class="section-kicker">6 — The ask</p>
+      <p class="section-kicker">5 — The ask</p>
       <h2 id="ask-title">What residents are asking for</h2>
       <div class="bottom-line">
-        <strong>One standard, set now: warm light — 2700K or lower — for every streetlight replacement in East Grand Rapids.</strong>
-        <p>Plus two small things: swap the harshest white outliers early instead of waiting out their lifespan, and publish the full inventory — the color of what's already up, and a count of the city's own lights — so the next decision starts from facts, not a blank page.</p>
+        <strong>One standard, set now: warm light — 3000K or lower — for every streetlight replacement in East Grand Rapids.</strong>
+        <p>Why 3000K: it is the warmest fixture Consumers Energy offers as standard — their “yellow” option, and already their standard replacement when a sodium post-top fails. 2700K exists only as a special order under Consumers' tariff, at an extra monthly charge per light. Plus two small things: swap the harshest white outliers early instead of waiting out their lifespan, and publish the full inventory — the color of what's already up, and a count of the city's own lights — so the next decision starts from facts, not a blank page.</p>
       </div>
     </section>
 
     <section aria-labelledby="ai-title">
-      <p class="section-kicker">7 — Opinion</p>
+      <p class="section-kicker">6 — Opinion</p>
       <h2 id="ai-title">What the AI recommends</h2>
       <div class="opinion-box">
         <span class="opinion-tag">Opinion — not city data</span>
         <p class="opinion-note">Everything above is sourced fact. This section is judgment: one general AI recommendation, kept separate from the numbers.</p>
         <ol class="recs">
-          <li><strong>Set the standard now, while it's free.</strong> Every sodium light Consumers replaces becomes an LED. A warm standard — 2700K or lower — adopted today costs ≈ $0 and decides the color of 210 future lights before they go up.</li>
+          <li><strong>Set the standard now, while it's free.</strong> Every sodium light Consumers replaces becomes an LED. A warm standard — 3000K or lower — adopted today costs ≈ $0 and decides the color of 210 future lights before they go up.</li>
           <li><strong>Don't pay for a mass swap.</strong> Replacing working LEDs early ($74,910–$272,400) is the worst-value version of this idea. Swap only the harshest white outliers — the corners residents actually complain about — inside the existing $132,000-a-year street-lighting budget.</li>
           <li><strong>Publish the inventory.</strong> One page listing every light, its owner, and its color temperature ends this argument permanently. Right now, nobody can even say how many harsh-white lights there are.</li>
         </ol>
       </div>
     </section>
 
+    <section aria-labelledby="resolution-title">
+      <p class="section-kicker">7 — Draft language</p>
+      <h2 id="resolution-title">The ask, in words the commission can adopt</h2>
+      <div class="resolution">
+        <span class="draft-tag">Draft — offered for the commission's use, not an official city document</span>
+        <ol>
+          <li>The City Commission requests that Consumers Energy specify LED streetlight fixtures of 3000K or lower for all replacements and new installations within the City of East Grand Rapids;</li>
+          <li>directs the City Manager to make that request in writing and report back on Consumers' response;</li>
+          <li>and requests a published inventory of every streetlight in the city — location, owner, fixture type, and color temperature — updated as replacements occur.</li>
+        </ol>
+      </div>
+    </section>
+
     <div class="sources">
-      <p><strong>Sources.</strong> Consumers Energy public ArcGIS streetlight inventory (“StreetlightsOutage_PROD,” the data behind streetlights.consumersenergy.com), clipped to the EGR municipal boundary, pulled December 8, 2026. City of East Grand Rapids FY2026 Annual Comprehensive Financial Report (year ended June 30, 2026) — fund balances, street-fund, public safety, water/sewer, parks-fund, debt-service, pension and OPEB figures. City Q1 FY2026-27 financial report and FY2025 general-ledger detail (FOIA) — street lighting budget and actuals. City streetlights page (eastgrmi.gov) — ownership split. Per-fixture costs: documented municipal projects compiled at thepricer.org (Marshfield, WI 2024: ~$331/light; Wheaton, IL 2025: ~$1,154/light), cross-checked against Grand Rapids' 2018 LED program (~$449/fixture, Government Technology).</p>
-      <p><strong>Not claimed:</strong> no 4000K/2700K split for the existing LEDs, and no combined citywide light total — neither is published anywhere, so both gaps are stated rather than estimated.</p>
+      <p><strong>Sources.</strong> Consumers Energy public ArcGIS streetlight inventory (“StreetlightsOutage_PROD,” the data behind streetlights.consumersenergy.com), clipped to the EGR municipal boundary, pulled December 8, 2026. City of East Grand Rapids FY2026 Annual Comprehensive Financial Report (year ended June 30, 2026) — General Fund unassigned balance, the reserve the swap costs are measured against. City Q1 FY2026-27 financial report and FY2025 general-ledger detail (FOIA) — street lighting budget and actuals. City streetlights page (eastgrmi.gov) — ownership split. Per-fixture costs: documented municipal projects compiled at thepricer.org (Marshfield, WI 2024: ~$331/light; Wheaton, IL 2025: ~$1,154/light), cross-checked against Grand Rapids' 2018 LED program (~$449/fixture, Government Technology).</p>
+      <p><strong>Not claimed:</strong> no 4000K/3000K split for the existing LEDs, and no combined citywide light total — neither is published anywhere, so both gaps are stated rather than estimated.</p>
     </div>
 
     <footer>
