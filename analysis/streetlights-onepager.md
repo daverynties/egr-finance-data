@@ -335,3 +335,153 @@ of the removed recommendations is preserved in the "Opinion section" chapter
 above for the record only. **Do not re-add an AI-recommendation or opinion
 section to this page unless David explicitly asks for one.** (The
 `.opinion-*` CSS classes remain in the stylesheet, unused.)
+
+## Update (Dec. 8, 2026, later still): wildlife block added; map labels corrected; mobile pass
+
+Three changes in one build, all on David's instruction (2026-12-08).
+
+### 1. Wildlife block (section 5, "The ask," after the bottom-line box)
+
+David asked for the nature case for warm light, in two movements: what the
+light does tonight, and what it does over years. The block as published
+(new `.wildlife` box, two paragraphs):
+
+> **What the light does to the animals.** It is the blue in the light that
+> does most of the harm. 4000K white is rich in it; 2700K has far less — and
+> blue scatters in the air, so white light brightens the whole sky, not just
+> the street. Moths and other night insects home in on blue-rich lamps and
+> circle them until they drop: in one field study, white LEDs left about
+> half as many moth caterpillars in hedgerows as unlit stretches, a worse
+> toll than the sodium lamps they replaced. Light-shy bats — Michigan's
+> little brown bat is one — avoid white-lit streets and lose the hunting
+> ground along them; in experiments they were as active under red light, the
+> warm end of the spectrum, as in darkness, but shunned white light.
+> Migrating birds pulled into bright light circle it instead of passing, and
+> some strike lit buildings.
+>
+> **And over the years.** Given time, the small harms compound. Light
+> pollution is now named in the research literature as one of the drivers of
+> insect declines — and insects are pollinators, and food for the birds,
+> bats, and fish around them. Under street lamps, night pollinators visited
+> flowers 62% less often in one study, and a study plant set 13% less fruit.
+> Light is also the calendar wildlife lives by — when to breed, flower,
+> migrate, rest — and artificial light shifts those schedules, so species
+> fall out of step with the food and mates they are timed for. In the water,
+> the zooplankton that should rise to the surface at night to graze on algae
+> stay deep under a lit sky, and the algae grow unchecked: the first step
+> toward a murkier lake. Nothing dramatic dies in a single night. The
+> light-tolerant species settle in around the lamps, the light-shy ones thin
+> out, and year by year the neighborhood holds fewer kinds of living things.
+
+**Source for every claim** (also added, in short form, to the page's Sources
+paragraph):
+
+- *Blue content is the mechanism; blue scatters → skyglow; 3000K-or-lower
+  guidance for wildlife* — DarkSky International, guidance on blue light and
+  skyglow (darksky.org: "Blue-rich white light scatters more easily in the
+  atmosphere, increasing skyglow").
+- *Insects drawn to lamps, flight-to-light, circling/exhaustion* — Owens &
+  Lewis, "The impact of artificial light at night on nocturnal insects: A
+  review and synthesis," *Ecology and Evolution* 8(22):11337–11358 (2018),
+  DOI 10.1002/ece3.4557.
+- *"About half as many moth caterpillars… worse than sodium"* — Boyes et
+  al., "Street lighting has detrimental impacts on local insect
+  populations," *Science Advances* 7(35):eabi8322 (2021): moth caterpillar
+  abundance in hedgerows 52% lower under white LED than unlit stretches,
+  vs. 41% lower under sodium; sodium "largely lack blue light, which
+  insects are most sensitive to."
+- *Bats* — Spoelstra et al., "Response of bats to light with different
+  spectra," *Proceedings of the Royal Society B* 284:20170075 (2017):
+  Myotis and Plecotus bats avoided white (and green) light and were equally
+  abundant/active under red light and darkness. The little brown bat is
+  *Myotis lucifugus*, a Michigan species. Note the study tested red light,
+  not 2700K; the page phrases it as "red light, the warm end of the
+  spectrum," which is what the study supports.
+- *Migrating birds* — Van Doren et al., "High-intensity urban light
+  installation dramatically alters nocturnal bird migration," *PNAS*
+  114(42):11175–11180 (2017): birds drawn in, circling, disoriented;
+  collisions with lighted structures. (The study did not test spectrum; the
+  blue/skyglow worsening is carried by the DarkSky mechanism sentence, not
+  attributed to this study.)
+- *Light pollution as a driver of insect declines; insects as food-web
+  base* — Owens et al., "Light pollution is a driver of insect declines,"
+  *Biological Conservation* 241:108259 (2020), DOI
+  10.1016/j.biocon.2019.108259.
+- *Pollination −62% visits, −13% fruit set* — Knop et al., "Artificial
+  light at night as a new threat to pollination," *Nature* 548:206–209
+  (2017), DOI 10.1038/nature23288 (fruit set measured on the focal plant
+  *Cirsium oleraceum*; the page says "a study plant").
+- *Timing/phenology shifts* — Sanders et al., "A meta-analysis of
+  biological impacts of artificial light at night," *Nature Ecology &
+  Evolution* 5:74–81 (2021), DOI 10.1038/s41559-020-01322-x (126 studies;
+  strong responses in hormone levels incl. melatonin, daily-activity onset,
+  life-history traits, seasonal phenology).
+- *Zooplankton DVM suppressed → algae graze less* — Moore et al., "Urban
+  light pollution alters the diel vertical migration of Daphnia,"
+  *Verhandlungen der Internationalen Vereinigung für Limnologie* 27:1–4
+  (2000): urban skyglow reduced Daphnia migration amplitude/magnitude in a
+  suburban lake; the paper's stated mechanism is that zooplankton grazing
+  influences water quality. Printed as mechanism only — **no claim is made
+  about Reeds Lake's current state.**
+- *Community re-sorting (light-tolerant replace light-sensitive)* —
+  qualitative summary of Sanders et al. 2021 (population/community
+  responses; some species benefit, others decline) and Sanders & Gaston,
+  "How ecological communities respond to artificial light at night,"
+  *Journal of Experimental Zoology A* 329:394–400 (2018).
+
+**DROPPED claim — fireflies.** David's brief suggested fireflies ("less
+blue-rich light interferes less"). The best peer-reviewed source contradicts
+it: Owens & Lewis, "Narrow-spectrum artificial light silences female
+fireflies," *Insect Conservation and Diversity* (2021), DOI
+10.1111/icad.12487 — *all* colors tested suppressed courtship, and bright
+**amber** light had the *greatest* impact on female receptivity, because
+amber overlaps fireflies' own signal color; Owens's Tufts dissertation
+(2022) found the same. For fireflies, what helps is darkness (and red light
+was least disruptive in field work) — not warm white. **Do not add a
+firefly-warmth claim to this page; it would be wrong.** Fireflies are
+therefore not mentioned in the block at all.
+
+### 2. Map label corrections (computed from OSM geometry, not eyeballed)
+
+Anchors were recomputed from `osm-roads-overpass.json` using the map's own
+projection (min/max fit of the boundary bbox reproduces all 145 SVG boundary
+vertices to ≤0.05 units): densified points along each named road, kept only
+points inside the boundary polygon, anchor placed on the road or offset
+~7–8 units perpendicular. Distances below are anchor-to-road, re-measured
+from the edited file:
+
+| Label | Old anchor (dist) | New anchor (dist) |
+|---|---|---|
+| Breton Rd | (604.8, 386.0) — 256.1, on the wrong road entirely | (354.3, 500.7) — 8.0, rotated −90 on the real Breton line (x≈346) |
+| Wealthy St | (178.9, 104.8) — 67.8 | (173.9, 180.3) — 7.0 |
+| Lake Dr | (502.8, 361.6) — 64.5 | (466.9, 423.4) — 7.0 (nearest in-boundary road point to the old label, offset SW) |
+| Cascade Rd | (596, 114) — 21.3 | (601.0, 100.6) — 7.0 |
+| Robinson Rd | (292, 68) — 13.8 | (290.2, 61.1) — 6.7, tightened onto the in-boundary segment |
+| Plymouth Ave | (86.6, 408.1) — unchanged per instruction (anchor-point distance measures 23.0; the rotated text column crosses the road) |
+| Hall St | (400, 456) — unchanged (5.6) |
+| Reeds Lake | (376.4, 155.7) — unchanged: no water polygon is derivable from the saved highway-only Overpass pull, and two fresh Overpass queries for `natural=water` in the bbox (Dec. 8, 2026) returned no ways, so there was nothing to center on |
+
+### 3. Mobile pass (readers arrive from Facebook on phones)
+
+No headless browser exists on this machine, so the 390px check was done by
+full HTML parse (clean), a CSS fixed-width audit, and effective-size
+arithmetic; the only fixed pixel width on the page was the cost table's
+`min-width:520px`, now overridden on small screens. All changes are in one
+`@media screen and (max-width:760px)` block, so **print rendering is
+untouched**:
+
+- Map labels: `.map-label` font-size 12.5 → 20 units on small screens. At a
+  390px viewport the map renders ~308px wide (scale ≈0.43), so labels go
+  from ~5.3px effective (illegible) to ~8.6px. Corrected positions kept.
+- Chart text (bar charts + Kelvin scale): 13 → 18 units (~7.7px effective),
+  same reasoning.
+- Cost table: `min-width:0`, font .8rem, tighter cell padding at ≤760px —
+  the 3-column table now fits the phone width and wraps instead of forcing
+  a 520px scroll region (`.table-wrap` keeps `overflow-x:auto` as backstop,
+  so the page itself can never overflow horizontally from the table).
+- Top bar: the brand's "— an independent explainer" span is hidden on small
+  screens so the brand + date chip fit one line.
+- Already fine and unchanged: both SVGs are `width:100%`/`height:auto` with
+  viewBoxes (scale, never overflow); the metric grid stacks 2×2 at ≤760px;
+  body text is 16px; the resolution and wildlife boxes are normal flow text
+  and wrap.
