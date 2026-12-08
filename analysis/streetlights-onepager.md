@@ -294,6 +294,17 @@ What changed:
    markers at 2200K (old sodium), 2700K (the ask), 3000K (Consumers' warmest
    stock), 4000K (harsh white). It fit without crowding the page, so it was
    included.
+   *Label-overlap fix (Dec. 8, 2026):* the original two-row label layout
+   (rows 20 units apart) collided — worst for the 2700K/3000K pair at the
+   mobile 18-unit font size. The scale was reworked to an alternating
+   layout (viewBox now 720×104): 2700K and 4000K labels sit above the bar,
+   2200K and 3000K below, each centered on its unchanged tick (x = 119.6 /
+   243.6 / 318 / 566); "3000K — Consumers' warmest stock" was shortened to
+   "3000K — warmest stock". Verified computationally with real Source Sans 3
+   text metrics and a conservative 0.52 em/char estimate at both the 13-unit
+   desktop and 18-unit mobile sizes: no label pair overlaps and nothing
+   clips the viewBox (tightest same-row gap 15.9 units under the
+   conservative estimate at 18 units, 33.5 with real metrics).
 7. **AI recommendation #1** now recommends the 2700K standard *and* asking
    Consumers to quote the special-order charge in the same motion.
 
