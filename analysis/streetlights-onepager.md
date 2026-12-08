@@ -147,21 +147,20 @@ The recommendation as published:
    color temperature ends this argument permanently. Right now, nobody can
    even say how many harsh-white lights there are.
 
-### AI votes panel
+### No per-AI votes panel (David's decision, Dec. 8, 2026)
 
-The opinion section ends with an "AI votes" mini-panel (a `<ul class="votes">`
-in the HTML), in the style of the parking-deck bond guide. Each vote is a
-single `<li>`: AI name, one-word verdict, one-line quote. **It currently
-contains only one vote:**
+The opinion section originally ended with an "AI votes" mini-panel in the
+style of the parking-deck bond guide, containing a single vote (Muse/Spark —
+Yes). On 2026-12-08 David decided against a per-AI votes panel: he wants
+**one general AI recommendation**, not separate votes. The panel (heading,
+`<ul class="votes">`, and the Muse vote entry) was removed the same day; the
+section now presents only the three recommendations above under the
+"Opinion — not city data" label, and its intro line reads "one general AI
+recommendation."
 
-- **Muse (Spark) — Yes.** "The rare civic upgrade that's free if you set the
-  spec before the conversions happen — and the costliest version is the one
-  nobody's proposing."
-
-Grok's vote was requested by email on 2026-12-08; it had not been received
-when this section shipped. Add Grok's, Claude's, or Codex's votes **only when
-actually received**, as identical one-line entries in the same list — never
-invent or paraphrase a vote into existence.
+A Grok vote had been requested by email on 2026-12-08, before this decision.
+It is **no longer needed** — if a reply arrives, do not add it to the page.
+Do not reintroduce a votes panel unless David asks for one.
 
 ## How to update this page
 
