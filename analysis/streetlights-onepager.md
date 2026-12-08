@@ -178,7 +178,7 @@ The page's cost content is limited to the fixture-swap benchmark scenarios.
 added in compact, inferred-labeled form — see the update section below. The
 LED-conversion savings estimate remains off the page.)
 
-## Opinion section (added Dec. 8, 2026): "What the AI recommends"
+## Opinion section (added Dec. 8, 2026; REMOVED later the same day — see the final update note): "What the AI recommends"
 
 The page carries one opinion section, placed after "The ask" (section 6) and
 before the sources block. It is **labeled opinion and fenced off from the
@@ -322,3 +322,16 @@ and clipped to the boundary polygon via an SVG clipPath. To regenerate the
 map: re-pull the GIS layer and the Overpass query, project both with the
 formula above, and verify the dot counts still match the fleet counts
 (LED 227 / HPS 207 / MV 3 = 437) before publishing.
+
+## Update (Dec. 8, 2026, final): "What the AI recommends" section REMOVED
+
+On David's instruction (2026-12-08), the entire opinion section — section
+heading, the fenced "Opinion — not city data" box, its intro line, and the
+three recommendations — was **removed from the page**. The page is now six
+sections: 1 The lights, 2 The gaps, 3 The street-lighting budget, 4 The cost
+of going warm, 5 The ask, 6 Draft language (the resolution renumbered from 7
+to 6; the cost-table footnote's cross-reference updated to match). The text
+of the removed recommendations is preserved in the "Opinion section" chapter
+above for the record only. **Do not re-add an AI-recommendation or opinion
+section to this page unless David explicitly asks for one.** (The
+`.opinion-*` CSS classes remain in the stylesheet, unused.)
