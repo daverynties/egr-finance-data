@@ -8,7 +8,7 @@
 ## Purpose
 
 A single-page, print-friendly resident explainer supporting a request that East Grand
-Rapids standardize on warm streetlight color (3000K or lower) for all future
+Rapids standardize on warm streetlight color (2700K or lower) for all future
 replacements, and swap the harshest white LED outliers early. It follows the house
 rules of this repo's public pages: plain language, nonpartisan, every number sourced,
 the author's own arithmetic labeled "inferred," and known gaps printed as gaps rather
@@ -35,7 +35,11 @@ than filled with estimates.
 | Per-fixture swap benchmark | $330–$1,200 installed | Documented municipal projects compiled by ThePricer: Marshfield WI (July 2024) ~$331/light actual; Wheaton IL (July 2025) ~$1,154/light decorative installed. Cross-check: Grand Rapids 2018 LED program ≈ $449/fixture (Government Technology) |
 | Swap 227 LEDs | $74,910–$272,400 = 1.2–4.4% of unassigned balance | **Inferred:** 227 × $330–$1,200; percentages vs. $6,155,632 |
 | Swap all 437 | $144,210–$524,400 = 2.3–8.5% of unassigned balance | **Inferred:** 437 × $330–$1,200 |
-| Standardize warm at replacement | ≈ $0 marginal | Warm and cool LED fixtures are the same product class/price; the change is a spec/contract decision (see caveat below) |
+| Standardize warm at replacement | ≈ $0 marginal fixture cost, plus an unpriced special-order surcharge | Warm and cool LED fixtures are the same product class/price. But the restored standard is 2700K, which is a special order under Consumers' GU-LED tariff — the page's cost table now carries an asterisk: fixtures ≈ $0 extra, plus Consumers' monthly special-order charge, unpriced until quoted (see the Dec. 8 reversal note below) |
+| AMA recommendation | 3000K or lower for community lighting | American Medical Association, Council on Science and Public Health, "Human and Environmental Effects of Light Emitting Diode (LED) Community Lighting" (2016). Cited on the page in "The ask" and in Sources. (An AMA sentence was cut in an early round for lacking a source in research.md; this citation is the source.) |
+| Per-light rent, effective | ~$235/light/year, all-in | **Inferred:** FY2025 electric service $102,705 ÷ 437 lights. The page notes that line also covers city-owned lights' power, so the true per-light rent is somewhat lower |
+| Owning an all-LED fleet | ~$70–$100/light/year | **Inferred benchmark:** electricity ~$20–25 + contracted maintenance ~$30–60 + replacement reserve ~$15/yr |
+| Rent-vs-own gap | On the order of $50,000/year | **Inferred:** raw arithmetic is 437 × ($235 − $70–100) ≈ $59,000–$72,000/yr, before the downward adjustment the page notes (the $102,705 line also carries city-owned lights' power). Page states "on the order of $50,000 a year," labeled inferred, in a compact note beside the ownership caveat — added Dec. 8, 2026 so the page backs the Facebook comment's claim |
 
 ## How the GIS extraction was done (2026-12-08)
 
@@ -170,6 +174,9 @@ streetlight inventory (see the note in "What is unknown," item 2); (2) savings
 math — no LED-conversion savings estimate and no rent-vs-own cost comparison
 appears on the page, even though the underlying figures exist in the research.
 The page's cost content is limited to the fixture-swap benchmark scenarios.
+**(Partially superseded later the same day:** the rent-vs-own comparison was
+added in compact, inferred-labeled form — see the update section below. The
+LED-conversion savings estimate remains off the page.)
 
 ## Opinion section (added Dec. 8, 2026): "What the AI recommends"
 
@@ -225,3 +232,93 @@ Do not reintroduce a votes panel unless David asks for one.
   "not published" gap language with the sourced figure and date.
 - Keep the byline and sourcing standard: resident-built, self-funded, not
   affiliated with the City of East Grand Rapids, Kent County, or any campaign.
+
+## Update (Dec. 8, 2026, later): standard flipped BACK to 2700K; street grid; comment-backing additions
+
+David's direction, same day: "we need all this to be in the 1 pager; the
+comment stays high level" — the (still unposted) Facebook comment's claims must
+all be backed on the page. And he rejected the "3000K is the realistic ask"
+framing outright: **the ask is 2700K again** ("even 3000 is too much. its just
+a special order and prob the same price"). Full history, so nobody flips it
+again without his say-so: page launched at 2700K → swept to 3000K (catalog
+logic, earlier update above) → **restored to 2700K** on David's explicit
+decision. 3000K now appears on the page only as (a) the factual statement of
+Consumers' warmest *stock* fixture, (b) the AMA's 3000K-or-lower ceiling,
+which 2700K satisfies, and (c) the factual "no 4000K/3000K split is published"
+gap language. Do NOT present 3000K as the recommended compromise anywhere.
+
+What changed:
+
+1. **Standard restored to "2700K or lower"** in the standfirst, meta
+   description, cost table, ownership caveat, "The ask," the AI
+   recommendation, and resolution clause 1. The honesty machinery is kept:
+   the page states plainly that Consumers' warmest stock fixture is 3000K,
+   that 2700K/2200K are tariff special orders at a quoted monthly adder, and
+   that the adder is unpriced until Consumers quotes it. The cost table's
+   first row now reads "≈ $0 extra*" / "~0%*" with a footnote: fixtures cost
+   the same; the special-order charge is unpriced until quoted; the
+   resolution asks for the quote.
+2. **"Warmer is possible" block** in "The ask" ("The one obstacle is
+   paperwork, not price"): 2700K and even 2200K aren't in Consumers' standard
+   lineup, but the GU-LED tariff allows special orders at an added monthly
+   per-light charge set by quote; fixtures cost about the same as standard
+   ones — the charge pays for non-standard stock; 2700K and 2200K would
+   *likely* price about the same (the page marks "likely, not certain").
+   Provenance: GU-LED tariff special-order provision (research.md §3.3);
+   fixture price parity from the same retail/municipal benchmarks used
+   elsewhere on the page; the "likely" is judgment and is flagged as such.
+3. **Resolution clause 2** now asks for the quote. The resolution as currently
+   published:
+   1. The City Commission requests that Consumers Energy specify LED
+      streetlight fixtures of 2700K or lower for all replacements and new
+      installations within the City of East Grand Rapids;
+   2. directs the City Manager to make that request in writing, ask
+      Consumers Energy to quote special-order pricing for 2700K and 2200K
+      fixtures, and report back on Consumers' response;
+   3. and requests a published inventory of every streetlight in the city —
+      location, owner, fixture type, and color temperature — updated as
+      replacements occur.
+4. **AMA line, sourced.** "The ask" now cites the American Medical
+   Association's 2016 guidance (Council on Science and Public Health, "Human
+   and Environmental Effects of Light Emitting Diode (LED) Community
+   Lighting"): color temperatures of 3000K or lower for community lighting.
+   Also added to the page's Sources paragraph, along with the GU-LED tariff.
+5. **Rent-vs-own note** beside the ownership caveat (section 4): ~$235/light/
+   year effective rent (inferred: $102,705 ÷ 437, with the city-owned-power
+   caveat printed) vs. ~$70–$100/light/year to own an all-LED fleet
+   (electricity ~$20–25 + contracted maintenance ~$30–60 + ~$15 replacement
+   reserve), a gap "on the order of $50,000 a year," every derived figure
+   labeled inferred with the arithmetic shown. This is the math behind the
+   Facebook comment's "tens of thousands a year more than owning" line.
+6. **Kelvin scale visual** in "The ask": a gradient strip (2000–4500K) with
+   markers at 2200K (old sodium), 2700K (the ask), 3000K (Consumers' warmest
+   stock), 4000K (harsh white). It fit without crowding the page, so it was
+   included.
+7. **AI recommendation #1** now recommends the 2700K standard *and* asking
+   Consumers to quote the special-order charge in the same motion.
+
+**Street grid added to the map.** Road geometry: OpenStreetMap via the
+Overpass API — query: `way["highway"~"^(motorway|trunk|primary|secondary|
+tertiary|unclassified|residential|living_street)(_link)?$"]` over the EGR
+bbox, pulled 2026-12-08 (696 ways). Raw response saved outside the repo at
+`~/workspace/egr-streetlights/osm-roads-overpass.json`. (Fetch note: POST to
+Overpass is egress-blocked on this machine and overpass-api.de returned 502
+"at capacity" repeatedly; the successful pull was a GET to overpass-api.de.)
+Rendered as light gray lines clipped to the boundary, beneath the dots:
+residential/unclassified thin (`--line`), tertiary mid, primary/secondary
+heavier (`--line-strong`). Labels added in the existing style: Robinson Rd,
+Cascade Rd, Hall St (existing labels kept: Reeds Lake, Wealthy St, Lake Dr,
+Breton Rd, Plymouth Ave). Attribution "© OpenStreetMap contributors" added to
+the map note and Sources.
+
+**Projection correction.** The earlier map note in this file said the map was
+"projected equirectangularly with a cos(latitude) longitude correction." That
+was wrong. The map actually uses an **independent linear stretch** of the
+boundary bbox into the 720×716 viewBox — x: lon −85.6300654…−85.5885659 →
+24…696; y: lat 42.9306788…42.9608504 → 692…24 — verified 2026-12-08 against
+all 145 boundary vertices (exact at 0.1-unit rounding). Roads were projected
+with the same mapping, simplified with Douglas-Peucker (0.7-unit tolerance),
+and clipped to the boundary polygon via an SVG clipPath. To regenerate the
+map: re-pull the GIS layer and the Overpass query, project both with the
+formula above, and verify the dot counts still match the fleet counts
+(LED 227 / HPS 207 / MV 3 = 437) before publishing.
