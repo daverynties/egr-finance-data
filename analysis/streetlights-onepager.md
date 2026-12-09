@@ -496,3 +496,13 @@ untouched**:
   viewBoxes (scale, never overflow); the metric grid stacks 2×2 at ≤760px;
   body text is 16px; the resolution and wildlife boxes are normal flow text
   and wrap.
+
+## Update — December 9, 2026 (after City Manager reply)
+
+The city's streetlights page (eastgrmi.gov/240/Streetlights) DOES state color temperatures, so the
+earlier "nobody publishes the color" claim was removed. What the city page says: Consumers cobra-heads
+convert to 4000K; city-owned Gaslight Village decorative flame bulbs 2200K and top posts 2700–3000K;
+Lakeside Dr. 2800K; Edgemere–Belvedere 3000K; San Lucia/San Lue Rae 2800K. It gives no light counts.
+Consumers' "Lighting the Way" guide: all cobras 4000K; 3000K only for post-tops replacing HPS post-tops.
+GU-LED tariff: special-order surcharge "may apply" (softened from "adds"). Still true: no per-light
+color field in the GIS data, no count of city-owned lights. Added the city's FHWA/4000K note for balance.
