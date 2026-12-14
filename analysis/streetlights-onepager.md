@@ -506,3 +506,10 @@ Lakeside Dr. 2800K; Edgemere–Belvedere 3000K; San Lucia/San Lue Rae 2800K. It 
 Consumers' "Lighting the Way" guide: all cobras 4000K; 3000K only for post-tops replacing HPS post-tops.
 GU-LED tariff: special-order surcharge "may apply" (softened from "adds"). Still true: no per-light
 color field in the GIS data, no count of city-owned lights. Added the city's FHWA/4000K note for balance.
+
+## Update 2026-12-14
+
+- **Ask moved: 2700K or lower → 3000K or lower** (David's decision, Dec 14, after Ann Arbor's written answers). Rationale printed on the page: FHWA research floor 3000K, AMA ceiling 3000K, warm end of EGR's city-owned range, Ann Arbor staff's retrospective 3000K preference. "Or lower" retained so a same-price 2700K quote can still be taken. Page, draft resolution, Kelvin scale, and meta updated; original 2700K ask acknowledged in section 5 text.
+- **New section 6, "What the city and Ann Arbor said":** dated correspondence record Dec 8–14 (resident letters, City Manager replies Dec 9/10, Ann Arbor inquiry and Cyrus Naheedy's Dec 11 written answers quoted verbatim). Raw emails deliberately NOT published: summary + key quotes only, full text available on request; Shea Charles's watts/Kelvin conflation stays out of public materials by standing decision. Resolution renumbered to section 7.
+- **Ann Arbor per-light cost added to section 4:** ~$306/light ($1.25M cap / 4,087 lights, shields + spares included, 80% grant-funded). Scaled inferred figures: 227 LEDs ≈ $69K, all 437 ≈ $134K, with catches printed (HPS→LED conversion vs color-only swap, scale, Consumers ownership).
+- Dec 14 email sent to City Manager (cc commission inbox, no clerk cc) forwarding Naheedy's full reply and stating the updated 3000K-or-lower ask; pending step is commission direction to staff to request Consumers' special-order quote.
